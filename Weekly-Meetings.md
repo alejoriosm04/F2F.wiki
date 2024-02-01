@@ -2,7 +2,7 @@ Reports of Weekly Agile meetings.
 
 ---
 
-## Week 1 - 2024-01-30
+## Week 1: 2024-01-30
 
 ### Alejandro Ríos
 - What did you do last week?
