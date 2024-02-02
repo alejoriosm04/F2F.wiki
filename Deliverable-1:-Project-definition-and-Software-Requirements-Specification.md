@@ -103,7 +103,7 @@
 
 > Each team must define at least 5 logical database requirements.
 
-### 3.6 Design contraints
+### 3.6 Design constraints
 > A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
 
 ## 4. Video
