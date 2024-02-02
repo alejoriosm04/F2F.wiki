@@ -1,6 +1,6 @@
 ## Reports
-1. [Weekly meetings](https://github.com/alejoriosm04/F2F/wiki/Weekly-Meetings)
-    1. [Week 1: 2024-01-30]
+1. Weekly meetings
+    1. [Weekly 1: 2024-01-30](https://github.com/alejoriosm04/F2F/wiki/Weekly-1:-2024%E2%80%9001%E2%80%9030)
     1. [Template](https://github.com/alejoriosm04/F2F/wiki/Template-for-weekly-meeting-report)
 
 ## Activities
