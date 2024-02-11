@@ -5,7 +5,7 @@
     1. [Template](https://github.com/alejoriosm04/F2F/wiki/Template-for-weekly-meeting-report)
 
 ## Activities
-1. [Team members](https://github.com/alejoriosm04/F2F/wiki/1.6-Agile-Practices)
+1. [Team members](https://github.com/alejoriosm04/F2F/wiki/Team-members)
 1. [Product vision board](https://github.com/alejoriosm04/F2F/wiki/1.7-Product-Vision-Board)
 
 ## Deliverables
