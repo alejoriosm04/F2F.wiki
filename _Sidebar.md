@@ -8,6 +8,7 @@
 1. [Team members](https://github.com/alejoriosm04/F2F/wiki/Team-members)
 1. [Product vision board](https://github.com/alejoriosm04/F2F/wiki/Product-Vision-Board)
 1. [Information Gathering](https://github.com/alejoriosm04/F2F/wiki/Information-Gathering)
+1. [Project References](https://github.com/alejoriosm04/F2F/wiki/Project-References)
 
 ## Deliverables
 1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/alejoriosm04/F2F/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
