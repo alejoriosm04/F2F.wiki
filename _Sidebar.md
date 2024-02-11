@@ -6,7 +6,7 @@
 
 ## Activities
 1. [Team members](https://github.com/alejoriosm04/F2F/wiki/Team-members)
-1. [Product vision board](https://github.com/alejoriosm04/F2F/wiki/1.7-Product-Vision-Board)
+1. [Product vision board](https://github.com/alejoriosm04/F2F/wiki/Product-Vision-Board)
 
 ## Deliverables
 1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/alejoriosm04/F2F/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
