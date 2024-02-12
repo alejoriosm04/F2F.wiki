@@ -2,6 +2,10 @@
 
 ## Full requirements list
 
+In the following file you will find all the identified functional requirements, raised from the template. Likewise, the results of the story points made in the team's Planning Poker session. From this session, the respective scores were obtained that allowed those important requirements to be identified.
+
+https://eafit-my.sharepoint.com/:x:/g/personal/ariosm_eafit_edu_co/EacCUQFeJJFMuEzhTvSqacoBYH3dYADFowdIF9BLaWAVoA?e=AGYk3j
+
 ## The 16 selected requirements
 
 ![image](https://github.com/alejoriosm04/F2F/assets/65176988/eecedc3e-7953-431a-b02b-f1d66cf2d8b6)
