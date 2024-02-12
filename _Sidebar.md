@@ -10,6 +10,7 @@
 1. [Information Gathering](https://github.com/alejoriosm04/F2F/wiki/Information-Gathering)
 1. [Project References](https://github.com/alejoriosm04/F2F/wiki/Project-References)
 1. [Functional Requirements](https://github.com/alejoriosm04/F2F/wiki/Functional-Requirements)
+1. [Domain Model](https://github.com/alejoriosm04/F2F/wiki/Domain-Model)
 
 ## Deliverables
 1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/alejoriosm04/F2F/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
