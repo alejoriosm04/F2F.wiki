@@ -1,4 +1,4 @@
-Here you will find the Information Gathering of the project!
+
 ## About F2F
 
 At FridgeToFeast, we want to provide practical solutions to meet various dietary needs. From families seeking healthy and diverse meals to busy individuals who are looking for efficient meal planning, and cooking enthusiasts who want to create personalized recipes with the available ingredients. Our main purpose is to improve nutrition, save time, and reduce food waste.
