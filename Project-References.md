@@ -1,5 +1,3 @@
-#Project References
-
 ##1. Cookpad
    Cookpad positions itself as a global platform designed to transform daily cooking routines into a more enjoyable and enriching experience. Its main purpose is to foster a community of home cooks around the world, where users can share and discover recipes, as well as various cooking tips. The platform allows its members to communicate, exchange ideas, and offer advice, creating a learning and culinary discovery environment. Additionally, Cookpad offers a Premium membership option that grants access to exclusive services and benefits, thus enhancing the culinary experience of its users (Cookpad Inc., n.d.).
 
