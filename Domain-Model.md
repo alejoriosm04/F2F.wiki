@@ -1,1 +1,1 @@
-![Domain Model Diagram](<images/FridgeToFeast (F2F) - Domain Model Diagram.jpg>)
+![Domain Model Diagram -F2F](<images/FridgeToFeast (F2F) - Domain Model Diagram.jpg>)
