@@ -1,1 +1,1 @@
-Here you will find the Domain Model of the project!
+![Domain Model Diagram](<images/FridgeToFeast (F2F) - Domain Model Diagram.jpg>)
