@@ -29,6 +29,6 @@ As text:
 1. When the user wants a new recipe the web app could provide the user the ability to choose the kind of food want to eat or cook   
 1. When the user wants a new recipe the web app could provide the user the ability to indicate the number of people they want to cook for   
 1. When the user wants to generate a new report the web app should provide custom reports if the last report was generated at least 15 days before  
-1. When a recipe is generate the web app shall provide the user the ability to mark as favourite the recipe   
-1. If the user wants to unmark a favourite recipe the web app shall provide the user the ability to unmark as favourite the recipe if the favourites list is not empty  
-1. When entering the web application the web app shall provide the user the ability to see the favourites list  in the favourites section 
+1. If a new user wants to use the platform the web app shall ask for signing up to the user in the database  and should ask for email and password
+1. Upon entering the web application The authentication system should allow the user to login into their account  which needs to be associated with their email
+1. If a person wants to see the platform either dark theme or light theme The platform Could change to a pre-made front end for dark and light theme   
