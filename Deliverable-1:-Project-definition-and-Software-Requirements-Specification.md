@@ -35,7 +35,7 @@
 ### 1.3 Product overview
 > The Product Overview subsection presents the software system context and design, and discusses the project's background. A general product overview should not be provided, only subsubsections should be developed.
 
-### 1.3.1 Product perspective
+#### 1.3.1 Product perspective
 > Define the system's relationship to other related products. If the product is an element of a larger system, then relate the requirements of that larger system to the functionality of the product covered by the SRS.
 
 > If the product is an element of a larger system, then identify the interfaces between the product covered by the SRS and the larger system of which the product is an element. A block diagram showing the major elements of the larger system, interconnections, and external interfaces can be helpful. Describe how the software operates within the following constraints: 
@@ -48,12 +48,12 @@
 > g) Operations; 
 > h) Site adaptation requirements.
 
-### 1.3.2 Product functions
+#### 1.3.2 Product functions
 
-### 1.3.3 User characteristics
+#### 1.3.3 User characteristics
 > Describe those general characteristics of the intended groups of users of the product including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise.
 
-### 1.3.4 Limitations
+#### 1.3.4 Limitations
 > Provide a general description of any other items that will limit the supplier's options, including: 
 > a) Regulatory policies; 
 > b) Hardware limitations (e.g., signal timing requirements); 
@@ -67,7 +67,7 @@
 > j) Safety and security considerations; 
 > k) Physical/mental considerations.
 
-## 1.4 Definitions
+### 1.4 Definitions
 > Spell out or define all acronyms and abbreviations used in the documents.
 > List, in alphabetical order, the definitions of the technical concepts used in the SRS document.
 
