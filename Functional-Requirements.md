@@ -18,8 +18,8 @@ As text:
 
 1. If the user wants to add an ingredients to the request then the web app shall provide the user with the ability to write the ingredients if the list of items in their Kitchen is nonempty  
 1. After the user has added all ingredients the web app should provide the user the ability to write the request  in the text box element 
-1. As soon as the request is sent the web app shall be able to display from OpenAI answer the recipe if the ingredients were actually edible  
-1. If the user wants to manage an ingredient then the web app shall provide the user with the ability to edit their Kitchen   
+1. If the user wants to manage an ingredient then the web app shall provide the user with the ability to edit their Kitchen     
+1. When The Kitchen is updated the system should save the timestamp  in the database    
 1. If the user wants to see statistics of their behaviour the web app shall provide the user with the ability to get custom reports if the user has data in the statistics section 
 1. If the user wants to see their recipes history the web app should provide the user with the ability to get the recipes if the user has data in their profile 
 1. If the user wants to connect on different electronic devices with internet the web app could be able to use a cell phone or computer to access their account   on any brand of modern cell phone or computer
