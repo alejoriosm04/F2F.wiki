@@ -28,7 +28,7 @@ As text:
 1. If the user wants to connect on different electronic devices with internet the web app could be able to use a cell phone or computer to access their account   on any brand of modern cell phone or computer 
 1. When a  user enters the web application on a Monday the web app should remind the user  to update their Kitchen information    
 1. If a person wants to see the platform either dark theme or light theme The platform Could change to a pre-made front end for dark and light theme      
-1. When the user wants to generate a new report the web app should provide custom reports if the last report was generated at least 15 days before  
-1. If a new user wants to use the platform the web app shall ask for signing up to the user in the database  and should ask for email and password
-1. Upon entering the web application The authentication system should allow the user to login into their account  which needs to be associated with their email
-1. If a person wants to see the platform either dark theme or light theme The platform Could change to a pre-made front end for dark and light theme   
+1. If the user wants to see their recipes history the web app should provide the user with the ability to get the recipes if the user has data in their profile   
+1. When a recipe is generate the web app shall be able to display from OpenAI answer the recipe image   
+1. When the user wants a new recipe the web app could provide the user the ability to indicate the number of people they want to cook for   
+1. When the user wants to generate a new report the web app should provide custom reports if the last report was generated at least 15 days before     
