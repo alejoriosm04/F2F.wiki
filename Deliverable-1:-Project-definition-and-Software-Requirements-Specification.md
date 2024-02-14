@@ -23,7 +23,14 @@
 ## 1. Introduction
 
 ### 1.1 Purpose
-> Delineate the purpose of the software to be specified. Define the reason(s) for which the software is being developed or modified.
+
+[//]: # "Delineate the purpose of the software to be specified. Define the reason(s) for which the software is being developed or modified."
+
+With the FridgeToFeast web application we seek to provide personalized recipes.
+We want to help, just to list a few,
+busy individuals who need to plan their meals,
+cooking enthusiasta with an exploratory desire,
+or people who want to change their diets.
 
 ### 1.2 Scope
 > Describe the scope of the software under consideration by: 
