@@ -34,11 +34,17 @@ cooking enthusiasta with an exploratory desire,
 or people who want to change their diets.
 
 ### 1.2 Scope
-> Describe the scope of the software under consideration by: 
-> a) Identifying the software product(s) to be produced by name (e.g., Host DBMS, Report Generator, etc.); 
-> b) Explaining what the software product(s) will do; 
-> c) Describing the application of the software being specified, including relevant benefits, objectives, and goals; 
-> d) Being consistent with similar statements in higher-level specifications (e.g., the system requirements specification), if they exist.
+
+[//]: # "Describe the scope of the software under consideration by: 
+a) Identifying the software product(s) to be produced by name (e.g., Host DBMS, Report Generator, etc.); 
+b) Explaining what the software product(s) will do; 
+c) Describing the application of the software being specified, including relevant benefits, objectives, and goals; 
+d) Being consistent with similar statements in higher-level specifications (e.g., the system requirements specification), if they exist."
+
+We are going to develop a web application that prompts the user for a list of ingredients (the ones in their kitchen).
+It will then provide the user with a recipe that uses the ingredients listed before.
+This proposed recipe will be stored in a database, so that we can perform data analytics later on.
+That history will also be used to show the user a bimonthly report of his recipes.
 
 ### 1.3 Product overview
 > The Product Overview subsection presents the software system context and design, and discusses the project's background. A general product overview should not be provided, only subsubsections should be developed.
