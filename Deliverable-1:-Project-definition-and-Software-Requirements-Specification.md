@@ -112,6 +112,10 @@ h) Site adaptation requirements."
 > k) Command formats; 
 > l) Endmessages.
 
+The program connects to OpenAI's API for the ChatGPT Large Lenguage Model.
+This “chatbot” generated the recipe from the list of ingredients.
+Its output, returned as a JSON, is shown to the user.
+
 ### 3.2 Functions
 > Functional requirements describe the system or system element functions or tasks to be performed. Define the fundamental actions that must take place in the software in accepting and processing the inputs and in processing and generating the outputs.
 >
