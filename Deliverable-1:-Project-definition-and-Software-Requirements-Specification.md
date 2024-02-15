@@ -162,13 +162,13 @@ Each team must define at least 20 functional requirements."
 [//]: # "Define usability (quality in use) requirements. Usability requirements and objectives for the software system include measurable effectiveness, efficiency, and satisfaction criteria in specific contexts of use.
 Each team must define at least 5 usability requirements."
 
-1. The server’s response time must not surpass 300 milliseconds.
+1. (UR1) The server’s response time must not surpass 300 milliseconds.
 
-2. The bandwidth speed must be of at least 3 Mbps.
+1. (UR2) The bandwidth speed must be of at least 3 Mbps.
 
-3. CPU usage must be monitored to ensure operation in the range of 70-80%.
+1. (UR3) CPU usage must be monitored to ensure operation in the range of 70-80%.
 
-4. A user account must be temporarily blocked after 3 failed login attempts.
+1. (UR4) A user account must be temporarily blocked after 3 failed login attempts.
 
 ### 3.4 Performance requirements
 
