@@ -4,6 +4,8 @@
     1. [Weekly 2: 2024-02-07](https://github.com/alejoriosm04/F2F/wiki/Weekly-2:-2024%E2%80%9002%E2%80%9007)
     1. [Weekly 3: 2024-02-12](https://github.com/alejoriosm04/F2F/wiki/Weekly-3:-2024%E2%80%9002%E2%80%9012)
     1. [Template](https://github.com/alejoriosm04/F2F/wiki/Template-for-weekly-meeting-report)
+1. Retrospective
+    1. Due on Sunday, February 18.
 
 ## Activities
 1. [Team members](https://github.com/alejoriosm04/F2F/wiki/Team-members)
