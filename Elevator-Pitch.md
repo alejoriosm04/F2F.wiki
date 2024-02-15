@@ -1,0 +1,7 @@
+Pardon our Spanish:
+
+> Imagina este escenario cotidiano: son las 7 de la mañana, te estás preparando para un largo día en la universidad o el trabajo, y la pregunta de siempre surge, “¿Qué llevo para el almuerzo?”. Con FridgeToFeast, esa pregunta se convierte en una oportunidad emocionante. Nuestra misión es simple: mejorar la nutrición, ahorrar tiempo precioso y reducir drásticamente el desperdicio de alimentos.
+> 
+> Sabías que, según estudios recientes, el promedio de las personas desperdicia hasta un 20% de los alimentos que compra? En el mundo acelerado de hoy, la facilidad de caer en elecciones poco saludables o el desperdicio innecesario de comida es alto. Aquí es donde FridgeToFeast marca la diferencia con nuestra innovadora aplicación web. Al analizar los ingredientes que ya tienes, nuestra plataforma impulsada por inteligencia artificial ofrece sugerencias de recetas personalizadas, asegurando que no solo aprovechas al máximo los alimentos que tienes, sino que también disfrutas de comidas deliciosas y saludables adaptadas a tus necesidades.
+> 
+> Desde un desayuno rápido antes de salir de casa hasta la coca del almuerzo que te acompaña a la universidad o el trabajo, FridgeToFeast te ayuda a hacer de la comida un momento destacado del día, sin estrés ni desperdicio. Únete a nosotros en FridgeToFeast para un enfoque más saludable y sostenible de la planificación de comidas. Descubre el placer de cocinar con lo que ya tienes en tu refrigerador y convierte cada comida en una celebración de sabor y bienestar. Prueba nuestra aplicación web hoy.
