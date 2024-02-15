@@ -154,6 +154,8 @@ Its output, returned as a JSON, is shown to the user.
 
 > Each team must define at least 5 logical database requirements.
 
+1. Every request to OpenAI's API must be logged. That includes the timestamp and user id.
+
 ### 3.6 Design constraints
 > A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations.
 
