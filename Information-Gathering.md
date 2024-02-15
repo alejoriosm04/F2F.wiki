@@ -10,4 +10,4 @@ Feel free to try out our web app for healthier, more convenient, and mindful eat
 
 ## F2F Mockup
 
-Link: https://shorturl.at/hkmrS
+Link: <https://figma.fun/wnEirg>
