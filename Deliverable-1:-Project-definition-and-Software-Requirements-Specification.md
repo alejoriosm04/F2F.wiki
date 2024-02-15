@@ -103,6 +103,8 @@ b) Supporting or background information that can help the readers of the SRS;
 c) A description of the problems to be solved by the software;
 d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements."
 
+[1] OpenAI, “How can I access GPT-4?” Accessed: Feb. 15, 2024. [Online]. Available: https://help.openai.com/en/articles/7102672-how-can-i-access-gpt-4
+
 ## 3. Specific requirements
 
 ### 3.1 External interfaces
@@ -187,11 +189,15 @@ e) Integrity constraints;
 f) Data retention requirements.
 Each team must define at least 5 logical database requirements."
 
-1. Every request to OpenAI's API must be logged. That includes the timestamp and user id.
+1. Every request to OpenAI's API must be logged. That includes the timestamp and
+   user id. The number of queries in the past 24 hours will be queried each time
+   the user sends a request for a new recipe.
 
 ### 3.6 Design constraints
 
 [//]: # "A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations."
+
+OpenAI limits the requests of its ChatGPT Plus plan to “40 messages every 3 hours.”
 
 ## 4. Video
 
