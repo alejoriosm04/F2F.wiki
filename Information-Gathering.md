@@ -8,6 +8,6 @@ Our web application, powered by artificial intelligence, simplifies meal plannin
 
 Feel free to try out our web app for healthier, more convenient, and mindful eating. At FridgeToFeast, we're here to make your kitchen life easier and help you enjoy delicious meals with what you already have in your fridge.
 
-##F2F Mockup
+## F2F Mockup
 
 Link: https://shorturl.at/hkmrS
