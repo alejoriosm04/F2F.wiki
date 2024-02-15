@@ -7,3 +7,7 @@ We live in a world where the pace of life is frantic and concerns about food are
 Our web application, powered by artificial intelligence, simplifies meal planning by analyzing the ingredients available in your kitchen and offering you a variety of recipes tailored to your needs and preferences. With FridgeToFeast, you'll not only find culinary inspiration, but you'll also be contributing to a more sustainable world by reducing food waste.
 
 Feel free to try out our web app for healthier, more convenient, and mindful eating. At FridgeToFeast, we're here to make your kitchen life easier and help you enjoy delicious meals with what you already have in your fridge.
+
+##F2F Mockup
+
+Link: https://shorturl.at/hkmrS
