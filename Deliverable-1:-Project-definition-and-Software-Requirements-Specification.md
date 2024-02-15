@@ -91,6 +91,10 @@ k) Physical/mental considerations."
 [//]: # "Spell out or define all acronyms and abbreviations used in the documents.
 List, in alphabetical order, the definitions of the technical concepts used in the SRS document."
 
+| Term | Definition                                                                            |
+|------|---------------------------------------------------------------------------------------|
+| API  | Application Programming Interface. Used to interact with an external system via code. |
+
 ## 2. References
 
 [//]: # "The SRS should contain additional supporting information including:
