@@ -126,6 +126,14 @@ Its output, returned as a JSON, is shown to the user.
 > 
 > Each team must define at least 5 usability requirements.
 
+1. The server’s response time must not surpass 300 milliseconds.
+
+2. The bandwidth speed must be of at least 3 Mbps.
+
+3. CPU usage must be monitored to ensure operation in the range of 70-80%.
+
+4. A user account must be temporarily blocked after 3 failed login attempts.
+
 ### 3.4 Performance requirements
 > A requirement that defines the extent or how well, and under what conditions, a function or task is to be performed. These are quantitative requirements of system performance and are verifiable individually. Note that there may be more than one performance requirement associated with a single function, functional requirement, or task. Specify both the static and the dynamic numerical requirements placed on the software or on human interaction with the software as a whole. Static numerical requirements may include the following: 
 > a) The number of terminals to be supported; 
