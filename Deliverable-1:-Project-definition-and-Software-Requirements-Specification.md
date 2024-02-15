@@ -47,20 +47,23 @@ This proposed recipe will be stored in a database, so that we can perform data a
 That history will also be used to show the user a bimonthly report of his recipes.
 
 ### 1.3 Product overview
-> The Product Overview subsection presents the software system context and design, and discusses the project's background. A general product overview should not be provided, only subsubsections should be developed.
+
+[//]: # "The Product Overview subsection presents the software system context and design, and discusses the project's background. A general product overview should not be provided, only subsubsections should be developed."
 
 #### 1.3.1 Product perspective
-> Define the system's relationship to other related products. If the product is an element of a larger system, then relate the requirements of that larger system to the functionality of the product covered by the SRS.
 
-> If the product is an element of a larger system, then identify the interfaces between the product covered by the SRS and the larger system of which the product is an element. A block diagram showing the major elements of the larger system, interconnections, and external interfaces can be helpful. Describe how the software operates within the following constraints: 
-> a) System interfaces; 
-> b) User interfaces; 
-> c) Hardware interfaces; 
-> d) Software interfaces;
-> e) Communications interfaces; 
-> f) Memory; 
-> g) Operations; 
-> h) Site adaptation requirements.
+[//]: # "Define the system's relationship to other related products. If the product is an element of a larger system, then relate the requirements of that larger system to the functionality of the product covered by the SRS."
+
+[//]: # "If the product is an element of a larger system, then identify the interfaces between the product covered by the SRS and the larger system of which the product is an element. A block diagram showing the major elements of the larger system, interconnections, and external interfaces can be helpful. Describe how the software operates within the following constraints: 
+a) System interfaces; 
+b) User interfaces; 
+c) Hardware interfaces; 
+d) Software interfaces;
+e) Communications interfaces; 
+f) Memory; 
+g) Operations; 
+h) Site adaptation requirements."
+
 
 #### 1.3.2 Product functions
 
