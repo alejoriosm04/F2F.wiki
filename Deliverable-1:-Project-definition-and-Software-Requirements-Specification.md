@@ -94,7 +94,7 @@ List, in alphabetical order, the definitions of the technical concepts used in t
 | Term | Definition                                                                            |
 |------|---------------------------------------------------------------------------------------|
 | API  | Application Programming Interface. Used to interact with an external system via code. |
-| AI  | Artificial Intelligence (AI): A branch of computer science focused on creating systems capable of performing tasks that normally require human intelligence, such as understanding natural language and recognizing patterns. |
+| AI  | Artificial Intelligence. A branch of computer science focused on creating systems capable of performing tasks that normally require human intelligence, such as understanding natural language and recognizing patterns. |
 ## 2. References
 
 [//]: # "The SRS should contain additional supporting information including:
