@@ -71,6 +71,14 @@ h) Site adaptation requirements."
 
 [//]: # "Describe those general characteristics of the intended groups of users of the product including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise."
 
+Our target users are composed of:
+
+1. People with few things to cook with
+
+1. Couples or families who have little time to cook
+
+1. Cooking or technology enthusiasts
+
 #### 1.3.4 Limitations
 
 [//]: # "Provide a general description of any other items that will limit the supplier's options, including:
