@@ -172,6 +172,8 @@ Each team must define at least 5 usability requirements."
 
 1. (UR4) A user account must be temporarily blocked after 3 failed login attempts.
 
+1. (UR5) If a person wants to see the platform either dark theme or light theme The platform Could change to a pre-made front end for dark and light theme
+
 ### 3.4 Performance requirements
 
 [//]: # "A requirement that defines the extent or how well, and under what conditions, a function or task is to be performed. These are quantitative requirements of system performance and are verifiable individually. Note that there may be more than one performance requirement associated with a single function, functional requirement, or task. Specify both the static and the dynamic numerical requirements placed on the software or on human interaction with the software as a whole. Static numerical requirements may include the following:
@@ -180,6 +182,14 @@ b) The number of simultaneous users to be supported;
 c) Amount and type of information to be handled
 Dynamic numerical requirements may include, for example, the numbers of transactions and tasks and the amount of data to be processed within certain time periods for both normal and peak workload conditions.
 Each team must define at least 5 performance requirements."
+
+| Code | Requirement                                                                            |Definition|
+|------|---------------------------------------------------------------------------------------|
+| PR001  | Server Response Time | The project shall ensure that the server response time does not exceed 300 milliseconds under normal operating conditions. This requirement aims to provide users with quick feedback and a smooth interaction experience with the platform.|
+| PR002  | Data Transfer Rate | The system must support a minimum data transfer rate of 3 Mbps to ensure efficient data exchange and a satisfactory user experience. This rate is crucial for supporting timely data delivery for user actions and content loading.|
+| PR003 | System Resource Utilization | The system's CPU usage should not exceed 70-80% for processing a user request, ensuring that sufficient resources are available for handling concurrent requests and maintaining overall system performance.|
+| PR004 | Maintainability Index | The project shall aim for a maintainability index above 70, considering factors such as code complexity and inter-component dependencies. This index reflects the ease with which the software can be understood, repaired, and enhanced.|
+| PR005 | Login Attempt Limit | To enhance security, the system must limit the number of failed login attempts to 3 before locking the account. This mechanism is designed to protect user data and prevent unauthorized access.|
 
 ### 3.5 Logical database requirements
 [//]: # "Specify the logical requirements for any information that is to be placed into a database, including:
