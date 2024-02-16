@@ -135,7 +135,7 @@ Its output, returned as a JSON, is shown to the user.
 Each team must define at least 20 functional requirements."
 
 | Code | Requirement |
-|-----------|--------------------------------------------------------------------------------------------|
+|-----------|--------------------------------------------|
 | FR001| If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty.|
 | FR002 | After adding all ingredients, the web app should allow the user to write the request in a text box element.|
 | FR003 | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.|
