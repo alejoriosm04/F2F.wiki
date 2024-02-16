@@ -256,6 +256,9 @@ e) Integrity constraints;
 f) Data retention requirements.
 Each team must define at least 5 logical database requirements."
 
+> [!WARNING]
+> Pending!
+
 1. Every request to OpenAI's API must be logged. That includes the timestamp and
    user id. The number of queries in the past 24 hours will be queried each time
    the user sends a request for a new recipe.
@@ -274,6 +277,9 @@ Each team must define at least 5 logical database requirements."
 
 ## 4. Video
 
+> [!WARNING]
+> Pending!
+>
 [//]: # "Add the link to the video, ensuring access: YouTube, Vimeo.
 All members must appear in the video.
  Video length: minimum 5 minutes - maximum 10 minutes.
@@ -284,6 +290,9 @@ Content of the video:
     • Top 12 functional requirements (prioritization activity must be done first)."
 
 ## 5. Project management
+
+> [!WARNING]
+> Pending! (High-level diagram).
 
 [//]: # "Create the project in GitHub and record top 20 requirements.
 Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?).
