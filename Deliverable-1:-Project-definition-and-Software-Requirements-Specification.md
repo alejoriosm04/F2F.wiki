@@ -174,6 +174,14 @@ Each team must define at least 5 usability requirements."
 
 1. (UR5) If a person wants to see the platform either dark theme or light theme The platform Could change to a pre-made front end for dark and light theme
 
+| Code | Requirement                                                                            |Definition|
+|------|---------------------------------------------------------------------------------------|---------------------|
+| UR1001  | Server Response Time for Enhanced Usability | To ensure a seamless and efficient user experience, the server's response time must not exceed 300 milliseconds. This requirement is crucial for maintaining user engagement and satisfaction by providing immediate feedback to user interactions.|
+| UR002  | Minimum Bandwidth Requirement | The platform must support a minimum bandwidth speed of 3 Mbps. This requirement is essential to facilitate fast data transfer rates, ensuring that users can access content and perform actions without experiencing delays.|
+| UR003 | Optimal CPU Usage for User Requests | CPU usage must be carefully managed to ensure that the system operates within the range of 70-80%. This operational range is selected to optimize system performance while leaving enough resources available to handle additional demands.|
+| UR004 | Account Security Through Login Attempt Limitation | To enhance user account security and prevent unauthorized access, the system must implement a mechanism that temporarily blocks a user account after 3 consecutive failed login attempts.|
+| UR005 | Theme Customization for User Preference | The platform should offer users the ability to switch between a pre-defined dark theme and light theme according to their preference. This feature aims to accommodate diverse user needs and lighting conditions, improving accessibility and comfort.|
+
 ### 3.4 Performance requirements
 
 [//]: # "A requirement that defines the extent or how well, and under what conditions, a function or task is to be performed. These are quantitative requirements of system performance and are verifiable individually. Note that there may be more than one performance requirement associated with a single function, functional requirement, or task. Specify both the static and the dynamic numerical requirements placed on the software or on human interaction with the software as a whole. Static numerical requirements may include the following:
@@ -189,7 +197,7 @@ Each team must define at least 5 performance requirements."
 | PR002  | Data Transfer Rate | The system must support a minimum data transfer rate of 3 Mbps to ensure efficient data exchange and a satisfactory user experience. This rate is crucial for supporting timely data delivery for user actions and content loading.|
 | PR003 | System Resource Utilization | The system's CPU usage should not exceed 70-80% for processing a user request, ensuring that sufficient resources are available for handling concurrent requests and maintaining overall system performance.|
 | PR004 | Maintainability Index | The project shall aim for a maintainability index above 70, considering factors such as code complexity and inter-component dependencies. This index reflects the ease with which the software can be understood, repaired, and enhanced.|
-| PR005 | Login Attempt Limit | To enhance security, the system must limit the number of failed login attempts to 3 before locking the account. This mechanism is designed to protect user data and prevent unauthorized access.|
+
 
 ### 3.5 Logical database requirements
 [//]: # "Specify the logical requirements for any information that is to be placed into a database, including:
