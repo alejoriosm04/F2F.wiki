@@ -92,6 +92,18 @@ Textual or graphical methods can be used to show the different functions and the
 diagram is not intended to show a design of a product, but simply shows the logical relationships among
 variables."
 
+The web app will:
+
+1. Keep track of the user's current ingredients.
+
+1. Show a recipe based on those ingredients.
+
+1. Show the history of recipes generated.
+
+1. Report the results of analyzing the most recent recipes.
+
+1. Keep track of the favorites state of each recipe.
+
 #### 1.3.3 User characteristics
 
 [//]: # "Describe those general characteristics of the intended groups of users of the product including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise."
