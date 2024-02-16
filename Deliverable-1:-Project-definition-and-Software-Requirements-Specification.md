@@ -66,6 +66,15 @@ f) Memory;
 g) Operations;
 h) Site adaptation requirements."
 
+Because we will develop a web app, we rely on the capabilities of modern browsers to correctly render our application.
+The design of our application, although meant to be responsive, is intended to be easy to use on smartphones.
+
+We will use the Django web framework, which is written in Python.
+Django has built-in features to handle database access and view rendering.
+
+As a web app without intense requirements (little to no rich media will be loaded), memory constraints are not an issue.
+
+To generate the recipes, we will connect to an API (most likely the one provided by OpenAI or Google) to send the prompt and get the response.
 
 #### 1.3.2 Product functions
 
@@ -125,6 +134,8 @@ List, in alphabetical order, the definitions of the technical concepts used in t
 | API  | Application Programming Interface. Used to interact with an external system via code. |
 | AI  | Artificial Intelligence. A branch of computer science focused on creating systems capable of performing tasks that normally require human intelligence, such as understanding natural language and recognizing patterns. |
 | Kitchen | A section of the application for managing the user's current ingredients. |
+| LLM | Large Language Model. A program that generates text based on a large corpus of data on which it was trained.
+| Prompt | The text sent to the LLM. Analogous to a question or request. |
 
 ## 2. References
 
