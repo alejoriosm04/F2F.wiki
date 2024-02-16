@@ -184,7 +184,7 @@ Dynamic numerical requirements may include, for example, the numbers of transact
 Each team must define at least 5 performance requirements."
 
 | Code | Requirement                                                                            |Definition|
-|------|---------------------------------------------------------------------------------------|
+|------|---------------------------------------------------------------------------------------|---------------------|
 | PR001  | Server Response Time | The project shall ensure that the server response time does not exceed 300 milliseconds under normal operating conditions. This requirement aims to provide users with quick feedback and a smooth interaction experience with the platform.|
 | PR002  | Data Transfer Rate | The system must support a minimum data transfer rate of 3 Mbps to ensure efficient data exchange and a satisfactory user experience. This rate is crucial for supporting timely data delivery for user actions and content loading.|
 | PR003 | System Resource Utilization | The system's CPU usage should not exceed 70-80% for processing a user request, ensuring that sufficient resources are available for handling concurrent requests and maintaining overall system performance.|
