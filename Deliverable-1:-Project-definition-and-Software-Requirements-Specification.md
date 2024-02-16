@@ -164,19 +164,9 @@ Each team must define at least 20 functional requirements."
 [//]: # "Define usability (quality in use) requirements. Usability requirements and objectives for the software system include measurable effectiveness, efficiency, and satisfaction criteria in specific contexts of use.
 Each team must define at least 5 usability requirements."
 
-1. (UR1) The server’s response time must not surpass 300 milliseconds.
-
-1. (UR2) The bandwidth speed must be of at least 3 Mbps.
-
-1. (UR3) CPU usage must be monitored to ensure operation in the range of 70-80%.
-
-1. (UR4) A user account must be temporarily blocked after 3 failed login attempts.
-
-1. (UR5) If a person wants to see the platform either dark theme or light theme The platform Could change to a pre-made front end for dark and light theme
-
 | Code | Requirement                                                                            |Definition|
 |------|---------------------------------------------------------------------------------------|---------------------|
-| UR1001  | Server Response Time for Enhanced Usability | To ensure a seamless and efficient user experience, the server's response time must not exceed 300 milliseconds. This requirement is crucial for maintaining user engagement and satisfaction by providing immediate feedback to user interactions.|
+| UR001  | Server Response Time for Enhanced Usability | To ensure a seamless and efficient user experience, the server's response time must not exceed 300 milliseconds. This requirement is crucial for maintaining user engagement and satisfaction by providing immediate feedback to user interactions.|
 | UR002  | Minimum Bandwidth Requirement | The platform must support a minimum bandwidth speed of 3 Mbps. This requirement is essential to facilitate fast data transfer rates, ensuring that users can access content and perform actions without experiencing delays.|
 | UR003 | Optimal CPU Usage for User Requests | CPU usage must be carefully managed to ensure that the system operates within the range of 70-80%. This operational range is selected to optimize system performance while leaving enough resources available to handle additional demands.|
 | UR004 | Account Security Through Login Attempt Limitation | To enhance user account security and prevent unauthorized access, the system must implement a mechanism that temporarily blocks a user account after 3 consecutive failed login attempts.|
