@@ -166,9 +166,7 @@ Each team must define at least 5 usability requirements."
 
 | Code | Requirement                                                                            |Definition|
 |------|---------------------------------------------------------------------------------------|---------------------|
-| UR001  | Server Response Time for Enhanced Usability | To ensure a seamless and efficient user experience, the server's response time must not exceed 300 milliseconds. This requirement is crucial for maintaining user engagement and satisfaction by providing immediate feedback to user interactions.|
-| UR002  | Minimum Bandwidth Requirement | The platform must support a minimum bandwidth speed of 3 Mbps. This requirement is essential to facilitate fast data transfer rates, ensuring that users can access content and perform actions without experiencing delays.|
-| UR003 | Optimal CPU Usage for User Requests | CPU usage must be carefully managed to ensure that the system operates within the range of 70-80%. This operational range is selected to optimize system performance while leaving enough resources available to handle additional demands.|
+
 | UR004 | Account Security Through Login Attempt Limitation | To enhance user account security and prevent unauthorized access, the system must implement a mechanism that temporarily blocks a user account after 3 consecutive failed login attempts.|
 | UR005 | Theme Customization for User Preference | The platform should offer users the ability to switch between a pre-defined dark theme and light theme according to their preference. This feature aims to accommodate diverse user needs and lighting conditions, improving accessibility and comfort.|
 
