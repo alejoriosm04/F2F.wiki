@@ -205,8 +205,6 @@ Each team must define at least 5 logical database requirements."
 
 [//]: # "A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations."
 
-OpenAI limits the requests of its ChatGPT Plus plan to “40 messages every 3 hours.”
-
 | Code | Requirement                                                                            |Definition|
 |------|---------------------------------------------------------------------------------------|---------------------|
 | DC001  | Maximum Message Requests for ChatGPT Plus Plan | The system must include functionality to limit users subscribed to the ChatGPT Plus plan to no more than 40 message requests within a rolling 3-hour window. This entails the implementation of a tracking mechanism that accurately counts the number of requests made by each Plus plan user. Upon reaching the limit of 40 requests, the system should automatically restrict the user from making additional requests until the start of the next 3-hour period in which they are again eligible to make up to 40 requests.|
