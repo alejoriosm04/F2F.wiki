@@ -139,24 +139,24 @@ Each team must define at least 20 functional requirements."
 | FR001| If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty.|
 | FR002 | After adding all ingredients, the web app should allow the user to write the request in a text box element.|
 | FR003 | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.|
-| R4             | When the Kitchen is updated, the system should save the timestamp in the database.                                                                           |
-| R5             | As soon as the request is sent, the web app shall display the recipe from OpenAI if the ingredients are edible.                                              |
-| R6             | When the user wants a new recipe, the web app could allow choosing the kind of food to eat or cook.                                                          |
-| R7             | If a new user wants to use the platform, the web app shall require signing up with email and password.                                                       |
-| R8             | Upon entering, the authentication system should allow login associated with their email.                                                                     |
-| R9             | If the user wants to see statistics, the web app shall provide custom reports if there is data in the statistics section.                                     |
-| R10            | If the user wants to connect on different devices, the web app could be accessed on any modern cell phone or computer.                                        |
-| R11            | When entering on a Monday, the web app should remind the user to update their Kitchen information.                                                           |
-| R12            | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                         |
-| R13            | When a recipe is generated, the web app shall display the recipe image from OpenAI.                                                                          |
-| R14            | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                       |
-| R15            | When the user wants to generate a new report, the web app should provide custom reports if the last report was generated at least 15 days before.            |
-| R16            | Upon entering, the authentication system should authorize access for allowed users only.                                                                     |
-| R17            | Before sending the request to OpenAI's API, the system shall count all daily requests sent by the user.                                                      |
-| R18            | When a recipe is generated, the web app shall allow the user to mark the recipe as favourite.                                                                |
-| R19            | If the user wants to unmark a favourite recipe, the web app shall allow this if the favourites list is not empty.                                            |
-| R20            | Upon entering, the web app shall allow the user to see the favourites list in the favourites section.                                                        |
-| R21            | While the application is loading, the web app should display an animation of a food item.                                                                    |
+| FR004             | When the Kitchen is updated, the system should save the timestamp in the database.                                                                           |
+| FR005             | As soon as the request is sent, the web app shall display the recipe from OpenAI if the ingredients are edible.                                              |
+| FR006             | When the user wants a new recipe, the web app could allow choosing the kind of food to eat or cook.                                                          |
+| FR007             | If a new user wants to use the platform, the web app shall require signing up with email and password.                                                       |
+| FR008             | Upon entering, the authentication system should allow login associated with their email.                                                                     |
+| FR009             | If the user wants to see statistics, the web app shall provide custom reports if there is data in the statistics section.                                     |
+| FR010            | If the user wants to connect on different devices, the web app could be accessed on any modern cell phone or computer.                                        |
+| FR011            | When entering on a Monday, the web app should remind the user to update their Kitchen information.                                                           |
+| FR012            | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                         |
+| FR013            | When a recipe is generated, the web app shall display the recipe image from OpenAI.                                                                          |
+| FR014            | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                       |
+| FR015            | When the user wants to generate a new report, the web app should provide custom reports if the last report was generated at least 15 days before.            |
+| FR016            | Upon entering, the authentication system should authorize access for allowed users only.                                                                     |
+| FR017            | Before sending the request to OpenAI's API, the system shall count all daily requests sent by the user.                                                      |
+| FR018            | When a recipe is generated, the web app shall allow the user to mark the recipe as favourite.                                                                |
+| FR019            | If the user wants to unmark a favourite recipe, the web app shall allow this if the favourites list is not empty.                                            |
+| FR020            | Upon entering, the web app shall allow the user to see the favourites list in the favourites section.                                                        |
+| FR021            | While the application is loading, the web app should display an animation of a food item.                                                                    |
 
 
 ### 3.3 Usability requirements
