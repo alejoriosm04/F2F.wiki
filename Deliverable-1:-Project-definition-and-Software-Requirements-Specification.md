@@ -147,16 +147,16 @@ Each team must define at least 20 functional requirements."
 | FR009             | If the user wants to see statistics, the web app shall provide custom reports if there is data in the statistics section.                                     |
 | FR010            | If the user wants to connect on different devices, the web app could be accessed on any modern cell phone or computer.                                        |
 | FR011            | When entering on a Monday, the web app should remind the user to update their Kitchen information.                                                           |
-| FR012            | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                         |
-| FR013            | When a recipe is generated, the web app shall display the recipe image from OpenAI.                                                                          |
-| FR014            | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                       |
-| FR015            | When the user wants to generate a new report, the web app should provide custom reports if the last report was generated at least 15 days before.            |
-| FR016            | Upon entering, the authentication system should authorize access for allowed users only.                                                                     |
-| FR017            | Before sending the request to OpenAI's API, the system shall count all daily requests sent by the user.                                                      |
-| FR018            | When a recipe is generated, the web app shall allow the user to mark the recipe as favourite.                                                                |
-| FR019            | If the user wants to unmark a favourite recipe, the web app shall allow this if the favourites list is not empty.                                            |
-| FR020            | Upon entering, the web app shall allow the user to see the favourites list in the favourites section.                                                        |
-| FR021            | While the application is loading, the web app should display an animation of a food item.                                                                    |
+| FR013            | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                         |
+| FR014            | When a recipe is generated, the web app shall display the recipe image from OpenAI.                                                                          |
+| FR015            | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                       |
+| FR016            | When the user wants to generate a new report, the web app should provide custom reports if the last report was generated at least 15 days before.            |
+| FR017            | Upon entering, the authentication system should authorize access for allowed users only.                                                                     |
+| FR018            | Before sending the request to OpenAI's API, the system shall count all daily requests sent by the user.                                                      |
+| FR019            | When a recipe is generated, the web app shall allow the user to mark the recipe as favourite.                                                                |
+| FR020            | If the user wants to unmark a favourite recipe, the web app shall allow this if the favourites list is not empty.                                            |
+| FR021            | Upon entering, the web app shall allow the user to see the favourites list in the favourites section.                                                        |
+| FR022            | While the application is loading, the web app should display an animation of a food item.                                                                    |
 
 
 ### 3.3 Usability requirements
