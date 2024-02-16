@@ -30,7 +30,7 @@
 With the FridgeToFeast web application we seek to provide personalized recipes.
 We want to help, just to list a few,
 busy individuals who need to plan their meals,
-cooking enthusiasta with an exploratory desire,
+cooking enthusiasts with an exploratory desire,
 or people who want to change their diets.
 
 ### 1.2 Scope
@@ -96,7 +96,7 @@ Our target users are:
 1. Technology enthusiasts, who might be more comfortable with a desktop computer
 
 We don't expect the users to have technical expertise.
-A responsive web application allows for an intuitive user experience. It also has the advantage of readily accomodating those who prefer a desktop version.
+A responsive web application allows for an intuitive user experience. It also has the advantage of readily accommodating those who prefer a desktop version.
 
 #### 1.3.4 Limitations
 
@@ -152,7 +152,7 @@ j) Data formats;
 k) Command formats;
 l) Endmessages."
 
-The program connects to OpenAI's API for the ChatGPT Large Lenguage Model.
+The program connects to OpenAI's API for the ChatGPT Large Language Model.
 This “chatbot” generated the recipe from the list of ingredients.
 Its output, returned as a JSON, is shown to the user.
 
