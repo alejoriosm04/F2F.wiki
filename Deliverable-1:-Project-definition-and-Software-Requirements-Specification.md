@@ -207,6 +207,13 @@ Each team must define at least 5 logical database requirements."
 
 OpenAI limits the requests of its ChatGPT Plus plan to “40 messages every 3 hours.”
 
+| Code | Requirement                                                                            |Definition|
+|------|---------------------------------------------------------------------------------------|---------------------|
+| DC001  | The system must include functionality to limit users subscribed to the ChatGPT Plus plan to no more than 40 message requests within a rolling 3-hour window. This entails the implementation of a tracking mechanism that accurately counts the number of requests made by each Plus plan user. Upon reaching the limit of 40 requests, the system should automatically restrict the user from making additional requests until the start of the next 3-hour period in which they are again eligible to make up to 40 requests.|
+| DC002  | Web Accessibility Standards | The system's design and user interface must adhere to Web Content Accessibility Guidelines (WCAG) 2.0 AA or higher to ensure accessibility for users with disabilities.|
+| DC003 | Data Security and Privacy Compliance | The system design must adhere to data security and privacy regulations, such as GDPR or any local data protection laws, to ensure the protection of user information and data.|
+
+
 ## 4. Video
 
 [//]: # "Add the link to the video, ensuring access: YouTube, Vimeo.
