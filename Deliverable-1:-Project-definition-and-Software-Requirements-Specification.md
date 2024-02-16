@@ -136,6 +136,10 @@ i) Criticality of the application;
 j) Safety and security considerations;
 k) Physical/mental considerations."
 
+It's common for APIs to have an hourly rate limit on requests.
+For example, Google's "Gemini" has a rate limit of 60 queries per minute.
+If too many users try to use the service at about the same time, it's possible that the request will rejected or it will time out.
+
 ### 1.4 Definitions
 
 [//]: # "Spell out or define all acronyms and abbreviations used in the documents.
@@ -157,7 +161,10 @@ b) Supporting or background information that can help the readers of the SRS;
 c) A description of the problems to be solved by the software;
 d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements."
 
-[1] OpenAI, “How can I access GPT-4?” Accessed: Feb. 15, 2024. [Online]. Available: https://help.openai.com/en/articles/7102672-how-can-i-access-gpt-4
+[1] Google AI for Developers, “Gemini API Pricing.” Accessed: Feb. 16, 2024. [Online]. Available: https://ai.google.dev/pricing
+
+[2] OpenAI, “How can I access GPT-4?” Accessed: Feb. 15, 2024. [Online]. Available: https://help.openai.com/en/articles/7102672-how-can-i-access-gpt-4
+
 
 ## 3. Specific requirements
 
