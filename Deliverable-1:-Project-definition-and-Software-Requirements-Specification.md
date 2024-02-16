@@ -67,6 +67,20 @@ h) Site adaptation requirements."
 
 #### 1.3.2 Product functions
 
+[//]: # "Provide a summary of the major functions that the software will perform. For example, an SRS for an
+accounting program may use this part to address customer account maintenance, customer statement, and
+invoice preparation without mentioning the vast amount of detail that each of those functions requires.
+Sometimes the function summary that is necessary for this part can be taken directly from the section of the
+higher-level specification (if one exists) that allocates particular functions to the software product.
+Note that for the sake of clarity
+a)
+The product functions should be organized in a way that makes the list of functions understandable to the
+acquirer or to anyone else reading the document for the first time.
+b)
+Textual or graphical methods can be used to show the different functions and their relationships. Such a
+diagram is not intended to show a design of a product, but simply shows the logical relationships among
+variables."
+
 #### 1.3.3 User characteristics
 
 [//]: # "Describe those general characteristics of the intended groups of users of the product including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise."
