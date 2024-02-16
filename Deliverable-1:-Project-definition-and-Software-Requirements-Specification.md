@@ -27,11 +27,12 @@
 
 [//]: # "Delineate the purpose of the software to be specified. Define the reason(s) for which the software is being developed or modified."
 
-With the FridgeToFeast web application we seek to provide personalized recipes.
-We want to help, just to list a few,
-busy individuals who need to plan their meals,
-cooking enthusiasts with an exploratory desire,
-or people who want to change their diets.
+We noticed it's common to not know what to cook out of what one has in the kitchen.
+The indecision can result in food going to waste, ordering probably less healthy food, or just being creatively frustrated.
+
+With the help of generative artificial intelligence, the FridgeToFeast web application will generate personalized recipes from a list of ingredients.
+
+It will help busy individuals who need to plan their meals, cooking enthusiasts with an exploratory desire, or people who want to change their diets.
 
 ### 1.2 Scope
 
