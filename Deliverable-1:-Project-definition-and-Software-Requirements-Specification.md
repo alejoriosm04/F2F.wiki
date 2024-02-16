@@ -134,11 +134,11 @@ Its output, returned as a JSON, is shown to the user.
 [//]: # "Functional requirements describe the system or system element functions or tasks to be performed. Define the fundamental actions that must take place in the software in accepting and processing the inputs and in processing and generating the outputs.
 Each team must define at least 20 functional requirements."
 
-| Requirement ID | Description                                                                                                                                                   |
-|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R1             | If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty.       |
-| R2             | After adding all ingredients, the web app should allow the user to write the request in a text box element.                                                  |
-| R3             | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.                                                      |
+| Code | Requirement |
+|-----------|--------------------------------------------------------------------------------------------|
+| FR001| If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty.|
+| FR002 | After adding all ingredients, the web app should allow the user to write the request in a text box element.|
+| FR003 | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.|
 | R4             | When the Kitchen is updated, the system should save the timestamp in the database.                                                                           |
 | R5             | As soon as the request is sent, the web app shall display the recipe from OpenAI if the ingredients are edible.                                              |
 | R6             | When the user wants a new recipe, the web app could allow choosing the kind of food to eat or cook.                                                          |
