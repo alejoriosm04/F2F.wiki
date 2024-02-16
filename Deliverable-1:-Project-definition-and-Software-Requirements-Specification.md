@@ -85,13 +85,18 @@ variables."
 
 [//]: # "Describe those general characteristics of the intended groups of users of the product including characteristics that may influence usability, such as educational level, experience, disabilities, and technical expertise."
 
-Our target users are composed of:
+Our target users are:
 
 1. People with few things to cook with
 
 1. Couples or families who have little time to cook
 
-1. Cooking or technology enthusiasts
+1. Cooking enthusiasts with a wide-range of experience
+
+1. Technology enthusiasts, who might be more comfortable with a desktop computer
+
+We don't expect the users to have technical expertise.
+A responsive web application allows for an intuitive user experience. It also has the advantage of readily accomodating those who prefer a desktop version.
 
 #### 1.3.4 Limitations
 
