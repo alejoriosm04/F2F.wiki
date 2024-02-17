@@ -225,6 +225,7 @@ Each team must define at least 5 usability requirements."
 
 | Code | Requirement                                                                            |Definition|
 |------|---------------------------------------------------------------------------------------|---------------------|
+| UR003 | Descriptive Error Messages | When the web app fails it should display an error message as descriptive as the system can diagnose. No technical information, just a general reason for failure. |
 | UR004 | Account Security Through Login Attempt Limitation | To enhance user account security and prevent unauthorized access, the system must implement a mechanism that temporarily blocks a user account after 3 consecutive failed login attempts.|
 | UR005 | Theme Customization for User Preference | The platform should offer users the ability to switch between a pre-defined dark theme and light theme according to their preference. This feature aims to accommodate diverse user needs and lighting conditions, improving accessibility and comfort.|
 
