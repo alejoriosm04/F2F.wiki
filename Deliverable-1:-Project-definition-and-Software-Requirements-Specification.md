@@ -298,7 +298,12 @@ Content of the video:
 
 ## 5. Project management
 
-- In the sidebar of the Wiki, you will find links to access each of the completed weeklys.
+- In the sidebar of the Wiki, you will find links to access each of the completed Weeklys.
+
+    Weekly meetings
+        1. [Weekly 1: 2024-01-30](https://github.com/alejoriosm04/F2F/wiki/Weekly-1:-2024%E2%80%9001%E2%80%9030)
+        1. [Weekly 2: 2024-02-07](https://github.com/alejoriosm04/F2F/wiki/Weekly-2:-2024%E2%80%9002%E2%80%9007)
+        1. [Weekly 3: 2024-02-12](https://github.com/alejoriosm04/F2F/wiki/Weekly-3:-2024%E2%80%9002%E2%80%9012)
 
 > [!WARNING]
 > Pending! (High-level diagram).
