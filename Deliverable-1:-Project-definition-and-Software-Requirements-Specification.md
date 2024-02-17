@@ -161,7 +161,7 @@ b) Supporting or background information that can help the readers of the SRS;
 c) A description of the problems to be solved by the software;
 d) Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements."
 
-Our software solution aims to enhance the cooking and meal planning experience for users by leveraging technology and community-driven insights. The following related programs highlight the ecosystem within which our solution operates and the potential areas for integration or differentiation:
+Our software solution aims to enhance the cooking and meal planning experience for users by leveraging technology and community-driven insights. The following related programs highlight the ecosystem within which our solution operates and the potential areas for integration or differentiation. These references are taken as examples of improvement for more efficient solutions for users.
 
 ### *1. Cookpad*
 
@@ -183,11 +183,6 @@ Our software solution aims to enhance the cooking and meal planning experience f
    This OpenAI GPT, named "Sous-chef," is designed to assist in the kitchen by offering recipe recommendations, culinary tips, and creative solutions for using available ingredients. The tool uses advanced natural language processing techniques to understand user queries and provide useful responses that facilitate meal preparation and experimentation in the kitchen (OpenAI, n.d.).
 
    - OpenAI. (n.d.). *GPT - Sous-chef*. Retrieved from https://chat.openai.com/g/g-3VrgJ1GpH-sous-chef
-
-[1] Google AI for Developers, “Gemini API Pricing.” Accessed: Feb. 16, 2024. [Online]. Available: https://ai.google.dev/pricing
-
-[2] OpenAI, “How can I access GPT-4?” Accessed: Feb. 15, 2024. [Online]. Available: https://help.openai.com/en/articles/7102672-how-can-i-access-gpt-4
-
 
 ## 3. Specific requirements
 
