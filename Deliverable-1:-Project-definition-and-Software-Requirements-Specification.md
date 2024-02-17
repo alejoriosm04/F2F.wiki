@@ -69,11 +69,11 @@ f) Memory;
 g) Operations;
 h) Site adaptation requirements."
 
-FridgeToFeast is an independent web application designed to provide personalized recipe recommendations based on user-inputted ingredients. As a standalone product, it relies on modern browsers to render its interface accurately. While prioritizing responsiveness, the design ensures ease of use on smartphones.
+FridgeToFeast is a web application designed to provide personalized recipe recommendations based on user-inputted ingredients. As a standalone product, it relies on modern browsers to render its interface accurately. Prioritizing responsiveness, the design ensures ease of use on smartphones.
 
 Developed using the Django web framework, written in Python, FridgeToFeast leverages built-in features for database access and view rendering. With minimal rich media requirements, memory constraints are not a significant issue for the application.
 
-The core functionality of FridgeToFeast involves interacting with external APIs, such as those provided by OpenAI or Google, to generate recipe suggestions. This interaction forms a critical aspect of the product's perspective, defining its capabilities within its development environment.
+The core functionality of FridgeToFeast involves interacting with external APIs, such as those provided by OpenAI or Google, to generate recipe suggestions. This interaction forms a critical aspect of the product's perspective.
 
 #### 1.3.2 Product functions
 
