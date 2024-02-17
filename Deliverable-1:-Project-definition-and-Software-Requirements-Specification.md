@@ -69,15 +69,21 @@ f) Memory;
 g) Operations;
 h) Site adaptation requirements."
 
-Because we will develop a web app, we rely on the capabilities of modern browsers to correctly render our application.
-The design of our application, although meant to be responsive, is intended to be easy to use on smartphones.
+a) ##### System interfaces: The application relies on modern web browsers to render its interface accurately. It communicates with external APIs, such as OpenAI or Google, to generate recipe recommendations based on user input. These APIs serve as crucial interfaces for retrieving data and processing user requests.
 
-We will use the Django web framework, which is written in Python.
-Django has built-in features to handle database access and view rendering.
+b) ##### User interfaces: FridgeToFeast features a responsive design optimized for various devices, including smartphones and desktop computers. User interactions are facilitated through intuitive interfaces, allowing users to easily input ingredients, view recipe recommendations, and manage their favorites.
 
-As a web app without intense requirements (little to no rich media will be loaded), memory constraints are not an issue.
+c) ##### Hardware interfaces: The application does not have direct dependencies on hardware interfaces. Instead, it utilizes the capabilities of the devices accessing the web application to display content and facilitate user interactions.
 
-To generate the recipes, we will connect to an API (most likely the one provided by OpenAI or Google) to send the prompt and get the response.
+d) ##### Software interfaces: FridgeToFeast is developed using the Django web framework, leveraging its built-in features for database management and view rendering. Additionally, the application interfaces with external APIs, utilizing their endpoints and protocols for recipe generation.
+
+e) ##### Communications interfaces: The application communicates with external APIs via HTTP requests to send user input data and receive recipe recommendations. These communication channels are essential for retrieving relevant information and providing personalized responses to users.
+
+f) ##### Memory: FridgeToFeast operates within the memory constraints typical of web applications. While the application may load data dynamically, it does not require extensive memory resources due to its lightweight nature and minimal use of rich media content.
+
+g) ##### Operations: The application's operations are facilitated by the Django web framework, which handles the routing of HTTP requests, data processing, and response generation. Standard web protocols ensure seamless communication between the client and server, facilitating smooth operation of the application.
+
+h) ##### Site adaptation requirements: FridgeToFeast is designed to be easily deployable on various hosting environments, requiring minimal site adaptation. It adheres to standard web development practices, making it compatible with common hosting configurations and server environments.
 
 #### 1.3.2 Product functions
 
