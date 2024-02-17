@@ -274,7 +274,8 @@ Each team must define at least 5 logical database requirements."
 #### b) Frequency of use
 In the context of the FridgeToFeast web application, the database will be utilized under the following scenarios, each with varying frequencies of data access.
 
-1. ##### User Information
+1. ##### User Information:
+- **Access Frequency**: High for reads (login, user interface personalization), medium for writes (profile updates).
 
 1. Couples or families who have little time to cook
 
