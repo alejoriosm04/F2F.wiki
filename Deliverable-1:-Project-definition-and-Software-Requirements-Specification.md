@@ -259,9 +259,6 @@ e) Integrity constraints;
 f) Data retention requirements.
 Each team must define at least 5 logical database requirements."
 
-> [!WARNING]
-> Pending!
-
 | ID    | Requirement                  | Definition  |
 |-------|------------------------------------|----------------------|
 | LDR01  | User Authentication                | The database must securely store user names, emails, and passwords for authentication and personalization, ensuring emails are unique and passwords are encrypted (Integrity Constraints). User data (User Entity) is retained indefinitely or until user requests deletion, in compliance with privacy laws (Data Retention). |
