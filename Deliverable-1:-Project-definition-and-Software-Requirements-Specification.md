@@ -262,9 +262,13 @@ Each team must define at least 5 logical database requirements."
 > [!WARNING]
 > Pending!
 
-1. Every request to OpenAI's API must be logged. That includes the timestamp and
-   user id. The number of queries in the past 24 hours will be queried each time
-   the user sends a request for a new recipe.
+| Function | Data Types and Descriptions |
+|----------|-----------------------------|
+| **Manage User Information** | - **Name**: String data type. Used to store the user's full name for personalization and communication purposes.<br>- **Age**: Integer data type. Used to provide age-appropriate recipe recommendations.<br>- **Date of Birth**: Date data type. Used to calculate the user's age and for potential birthday-related features.<br>- **Email**: String data type. Used as a unique identifier for the user's account and for communication purposes.<br>- **Password**: String data type. Used for securing the user's account. It is recommended to store passwords as hashed values for security. |
+| **Track Kitchen Inventory** | - **Ingredient Name**: String data type. Used to store the names of ingredients the user has in their kitchen.<br>- **Quantity**: String or Numerical data type. Used to track the amount of each ingredient available.<br>- **Expiration Date** (Optional): Date data type. Used to track when an ingredient is no longer good to use. |
+| **Provide Recipe Suggestions** | - **Recipe Name**: String data type. Used to store the name of the recipe suggested to the user.<br>- **Ingredient List**: String data type or a relation to the Ingredients entity. Used to specify which ingredients are needed for the recipe.<br>- **Preparation Instructions**: Text data type. Used to provide step-by-step instructions on how to prepare the dish.<br>- **Serving Size**: Integer data type. Used to inform the user about the number of servings the recipe makes. |
+| **Log OpenAI API Requests** | - **Log ID**: Integer data type. A unique identifier for each log entry.<br>- **User ID**: Integer or String data type. Used to link each API request log to a specific user.<br>- **Timestamp of Request**: Timestamp data type. Used to record the exact date and time when each request to OpenAI's API is made.<br>- **Query Count (Past 24 Hours)**: Dynamic query calculation, not a direct data type. |
+
 
 ### 3.6 Design constraints
 
