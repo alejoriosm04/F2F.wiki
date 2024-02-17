@@ -15,6 +15,7 @@
 1. [Functional Requirements](https://github.com/alejoriosm04/F2F/wiki/Functional-Requirements)
 1. [Domain Model](https://github.com/alejoriosm04/F2F/wiki/Domain-Model)
 1. [Elevator Pitch](https://github.com/alejoriosm04/F2F/wiki/Elevator-Pitch)
+1. [High Level Diagram](https://github.com/alejoriosm04/F2F/wiki/High-Level-Diagram)
 
 ## Deliverables
 1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/alejoriosm04/F2F/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
