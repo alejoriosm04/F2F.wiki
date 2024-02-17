@@ -145,13 +145,13 @@ If too many users try to use the service at about the same time, it's possible t
 [//]: # "Spell out or define all acronyms and abbreviations used in the documents.
 List, in alphabetical order, the definitions of the technical concepts used in the SRS document."
 
-| Term | Definition                                                                            |
-|------|---------------------------------------------------------------------------------------|
-| API  | Application Programming Interface. Used to interact with an external system via code. |
-| AI  | Artificial Intelligence. A branch of computer science focused on creating systems capable of performing tasks that normally require human intelligence, such as understanding natural language and recognizing patterns. |
-| Kitchen | A section of the application for managing the user's current ingredients. |
-| LLM | Large Language Model. A program that generates text based on a large corpus of data on which it was trained.
-| Prompt | The text sent to the LLM. Analogous to a question or request. |
+| Term    | Definition                                                                                                                                                                                                               |
+|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| API     | Application Programming Interface. Used to interact with an external system via code.                                                                                                                                    |
+| AI      | Artificial Intelligence. A branch of computer science focused on creating systems capable of performing tasks that normally require human intelligence, such as understanding natural language and recognizing patterns. |
+| Kitchen | A section of the application for managing the user's current ingredients.                                                                                                                                                |
+| LLM     | Large Language Model. A program that generates text based on a large corpus of data on which it was trained.                                                                                                             |
+| Prompt  | The text sent to the LLM. Analogous to a question or request.                                                                                                                                                            |
 
 ## 2. References
 
@@ -193,29 +193,29 @@ Its output, returned as a JSON, is shown to the user.
 [//]: # "Functional requirements describe the system or system element functions or tasks to be performed. Define the fundamental actions that must take place in the software in accepting and processing the inputs and in processing and generating the outputs.
 Each team must define at least 20 functional requirements."
 
-| Code | Requirement |
-|-----------|--------------------------------------------|
-| FR001| If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty.|
-| FR002 | After adding all ingredients, the web app should allow the user to write the request in a text box element.|
-| FR003 | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.|
-| FR004             | When the Kitchen is updated, the system should save the timestamp in the database.                                                                           |
-| FR005             | As soon as the request is sent, the web app shall display the recipe from OpenAI if the ingredients are edible.                                              |
-| FR006             | When the user wants a new recipe, the web app could allow choosing the kind of food to eat or cook.                                                          |
-| FR007             | If a new user wants to use the platform, the web app shall require signing up with email and password.                                                       |
-| FR008             | Upon entering, the authentication system should allow login associated with their email.                                                                     |
-| FR009             | If the user wants to see statistics, the web app shall provide custom reports if there is data in the statistics section.                                     |
-| FR010            | If the user wants to connect on different devices, the web app could be accessed on any modern cell phone or computer.                                        |
-| FR011            | When entering on a Monday, the web app should remind the user to update their Kitchen information.                                                           |
-| FR013            | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                         |
-| FR014            | When a recipe is generated, the web app shall display the recipe image from OpenAI.                                                                          |
-| FR015            | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                       |
-| FR016            | When the user wants to generate a new report, the web app should provide custom reports if the last report was generated at least 15 days before.            |
-| FR017            | Upon entering, the authentication system should authorize access for allowed users only.                                                                     |
-| FR018            | Before sending the request to OpenAI's API, the system shall count all daily requests sent by the user.                                                      |
-| FR019            | When a recipe is generated, the web app shall allow the user to mark the recipe as favourite.                                                                |
-| FR020            | If the user wants to unmark a favourite recipe, the web app shall allow this if the favourites list is not empty.                                            |
-| FR021            | Upon entering, the web app shall allow the user to see the favourites list in the favourites section.                                                        |
-| FR022            | While the application is loading, the web app should display an animation of a food item.                                                                    |
+| Code  | Requirement                                                                                                                                             |
+|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| FR001 | If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty. |
+| FR002 | After adding all ingredients, the web app should allow the user to write the request in a text box element.                                             |
+| FR003 | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.                                                 |
+| FR004 | When the Kitchen is updated, the system should save the timestamp in the database.                                                                      |
+| FR005 | As soon as the request is sent, the web app shall display the recipe from OpenAI if the ingredients are edible.                                         |
+| FR006 | When the user wants a new recipe, the web app could allow choosing the kind of food to eat or cook.                                                     |
+| FR007 | If a new user wants to use the platform, the web app shall require signing up with email and password.                                                  |
+| FR008 | Upon entering, the authentication system should allow login associated with their email.                                                                |
+| FR009 | If the user wants to see statistics, the web app shall provide custom reports if there is data in the statistics section.                               |
+| FR010 | If the user wants to connect on different devices, the web app could be accessed on any modern cell phone or computer.                                  |
+| FR011 | When entering on a Monday, the web app should remind the user to update their Kitchen information.                                                      |
+| FR013 | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                    |
+| FR014 | When a recipe is generated, the web app shall display the recipe image from OpenAI.                                                                     |
+| FR015 | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                  |
+| FR016 | When the user wants to generate a new report, the web app should provide custom reports if the last report was generated at least 15 days before.       |
+| FR017 | Upon entering, the authentication system should authorize access for allowed users only.                                                                |
+| FR018 | Before sending the request to OpenAI's API, the system shall count all daily requests sent by the user.                                                 |
+| FR019 | When a recipe is generated, the web app shall allow the user to mark the recipe as favourite.                                                           |
+| FR020 | If the user wants to unmark a favourite recipe, the web app shall allow this if the favourites list is not empty.                                       |
+| FR021 | Upon entering, the web app shall allow the user to see the favourites list in the favourites section.                                                   |
+| FR022 | While the application is loading, the web app should display an animation of a food item.                                                               |
 
 
 ### 3.3 Usability requirements
@@ -223,11 +223,11 @@ Each team must define at least 20 functional requirements."
 [//]: # "Define usability (quality in use) requirements. Usability requirements and objectives for the software system include measurable effectiveness, efficiency, and satisfaction criteria in specific contexts of use.
 Each team must define at least 5 usability requirements."
 
-| Code | Requirement                                                                            |Definition|
-|------|---------------------------------------------------------------------------------------|---------------------|
-| UR003 | Descriptive Error Messages | When the web app fails it should display an error message as descriptive as the system can diagnose. No technical information, just a general reason for failure. |
-| UR004 | Account Security Through Login Attempt Limitation | To enhance user account security and prevent unauthorized access, the system must implement a mechanism that temporarily blocks a user account after 3 consecutive failed login attempts.|
-| UR005 | Theme Customization for User Preference | The platform should offer users the ability to switch between a pre-defined dark theme and light theme according to their preference. This feature aims to accommodate diverse user needs and lighting conditions, improving accessibility and comfort.|
+| Code  | Requirement                                       | Definition                                                                                                                                                                                                                                              |
+|-------|---------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| UR003 | Descriptive Error Messages                        | When the web app fails it should display an error message as descriptive as the system can diagnose. No technical information, just a general reason for failure.                                                                                       |
+| UR004 | Account Security Through Login Attempt Limitation | To enhance user account security and prevent unauthorized access, the system must implement a mechanism that temporarily blocks a user account after 3 consecutive failed login attempts.                                                               |
+| UR005 | Theme Customization for User Preference           | The platform should offer users the ability to switch between a pre-defined dark theme and light theme according to their preference. This feature aims to accommodate diverse user needs and lighting conditions, improving accessibility and comfort. |
 
 ### 3.4 Performance requirements
 
@@ -238,13 +238,13 @@ c) Amount and type of information to be handled
 Dynamic numerical requirements may include, for example, the numbers of transactions and tasks and the amount of data to be processed within certain time periods for both normal and peak workload conditions.
 Each team must define at least 5 performance requirements."
 
-| Code | Requirement                                                                            |Definition|
-|------|---------------------------------------------------------------------------------------|---------------------|
-| PR001  | Server Response Time | The project shall ensure that the server response time does not exceed 300 milliseconds under normal operating conditions. This requirement aims to provide users with quick feedback and a smooth interaction experience with the platform.|
-| PR002  | Data Transfer Rate | The system must support a minimum data transfer rate of 3 Mbps to ensure efficient data exchange and a satisfactory user experience. This rate is crucial for supporting timely data delivery for user actions and content loading.|
-| PR003 | System Resource Utilization | The system's CPU usage should not exceed 70-80% for processing a user request, ensuring that sufficient resources are available for handling concurrent requests and maintaining overall system performance.|
-| PR004 | Maintainability Index | The project shall aim for a maintainability index above 70, considering factors such as code complexity and inter-component dependencies. This index reflects the ease with which the software can be understood, repaired, and enhanced.|
-| PR005 | Data Synchronization | Upon updating their Kitchen inventory or settings, users must see these changes reflected immediately in the recipe generation section, enabling them to select updated options in real-time. Additionally, the system must ensure that these updates are synchronized across all of the user's devices seamlessly.|
+| Code  | Requirement                 | Definition                                                                                                                                                                                                                                                                                                          |
+|-------|-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| PR001 | Server Response Time        | The project shall ensure that the server response time does not exceed 300 milliseconds under normal operating conditions. This requirement aims to provide users with quick feedback and a smooth interaction experience with the platform.                                                                        |
+| PR002 | Data Transfer Rate          | The system must support a minimum data transfer rate of 3 Mbps to ensure efficient data exchange and a satisfactory user experience. This rate is crucial for supporting timely data delivery for user actions and content loading.                                                                                 |
+| PR003 | System Resource Utilization | The system's CPU usage should not exceed 70-80% for processing a user request, ensuring that sufficient resources are available for handling concurrent requests and maintaining overall system performance.                                                                                                        |
+| PR004 | Maintainability Index       | The project shall aim for a maintainability index above 70, considering factors such as code complexity and inter-component dependencies. This index reflects the ease with which the software can be understood, repaired, and enhanced.                                                                           |
+| PR005 | Data Synchronization        | Upon updating their Kitchen inventory or settings, users must see these changes reflected immediately in the recipe generation section, enabling them to select updated options in real-time. Additionally, the system must ensure that these updates are synchronized across all of the user's devices seamlessly. |
 
 
 ### 3.5 Logical database requirements
@@ -268,12 +268,12 @@ Each team must define at least 5 logical database requirements."
 
 [//]: # "A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations."
 
-| Code | Requirement                                                                            |Definition|
-|------|---------------------------------------------------------------------------------------|---------------------|
-| DC001  | Maximum Message Requests for ChatGPT Plus Plan | The system must include functionality to limit users subscribed to the ChatGPT Plus plan to no more than 40 message requests within a rolling 3-hour window. This entails the implementation of a tracking mechanism that accurately counts the number of requests made by each Plus plan user. Upon reaching the limit of 40 requests, the system should automatically restrict the user from making additional requests until the start of the next 3-hour period in which they are again eligible to make up to 40 requests.|
-| DC002  | Web Accessibility Standards | The system's design and user interface must adhere to Web Content Accessibility Guidelines (WCAG) 2.0 AA or higher to ensure accessibility for users with disabilities.|
-| DC003 | Mobile Responsiveness | The system's design must be responsive, adapting seamlessly to different screen sizes and orientations, including mobile devices, tablets, and desktops.|
-| DC004 | Data Security and Privacy Compliance | The system design must adhere to data security and privacy regulations, such as GDPR or any local data protection laws, to ensure the protection of user information and data.|
+| Code  | Requirement                                    | Definition                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+|-------|------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| DC001 | Maximum Message Requests for ChatGPT Plus Plan | The system must include functionality to limit users subscribed to the ChatGPT Plus plan to no more than 40 message requests within a rolling 3-hour window. This entails the implementation of a tracking mechanism that accurately counts the number of requests made by each Plus plan user. Upon reaching the limit of 40 requests, the system should automatically restrict the user from making additional requests until the start of the next 3-hour period in which they are again eligible to make up to 40 requests. |
+| DC002 | Web Accessibility Standards                    | The system's design and user interface must adhere to Web Content Accessibility Guidelines (WCAG) 2.0 AA or higher to ensure accessibility for users with disabilities.                                                                                                                                                                                                                                                                                                                                                         |
+| DC003 | Mobile Responsiveness                          | The system's design must be responsive, adapting seamlessly to different screen sizes and orientations, including mobile devices, tablets, and desktops.                                                                                                                                                                                                                                                                                                                                                                        |
+| DC004 | Data Security and Privacy Compliance           | The system design must adhere to data security and privacy regulations, such as GDPR or any local data protection laws, to ensure the protection of user information and data.                                                                                                                                                                                                                                                                                                                                                  |
 
 
 ## 4. Video
