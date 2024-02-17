@@ -302,7 +302,7 @@ Content of the video:
     1. [Weekly 1: 2024-01-30](https://github.com/alejoriosm04/F2F/wiki/Weekly-1:-2024%E2%80%9001%E2%80%9030)
     1. [Weekly 2: 2024-02-07](https://github.com/alejoriosm04/F2F/wiki/Weekly-2:-2024%E2%80%9002%E2%80%9007)
     1. [Weekly 3: 2024-02-12](https://github.com/alejoriosm04/F2F/wiki/Weekly-3:-2024%E2%80%9002%E2%80%9012)
-1. See [Backlog](https://github.com/users/alejoriosm04/projects/1).
+1. See [Backlog](https://github.com/users/alejoriosm04/projects/1)
 
 [//]: # "Create the project in GitHub and record top 20 requirements.
 Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?).
