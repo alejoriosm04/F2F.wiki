@@ -4,6 +4,6 @@ It is a service for families seeking healthy and diverse meals, busy individuals
 
 ## Board
 
-![Product Vision Board - Product Vision Board](https://github.com/alejoriosm04/F2F/assets/65176988/246b777c-17c2-4f17-95ce-0dd1be557097)
+![FridgeToFeast (F2F) - Product Vision Board](<images/FridgeToFeast (F2F) - Product Vision Board.jpg>)
 
 Link: https://miro.com/app/board/uXjVN1SUJTc=/?share_link_id=532632953513
