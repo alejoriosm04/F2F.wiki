@@ -288,12 +288,6 @@ In the context of the FridgeToFeast web application, the database will be utiliz
 4. **Favorites Recipes**
    - **Access Frequency**: High for reads (users reviewing favorites), medium for writes (adding or removing favorites).
 
-
-
-1. Cooking enthusiasts with a wide-range of experience
-
-1. Technology enthusiasts, who might be more comfortable with a desktop computer
-
 ### 3.6 Design constraints
 
 [//]: # "A requirement that limits the options open to a designer of a solution by imposing immovable boundaries and limits (e.g., the system shall incorporate a legacy or provided system element, or certain data shall be maintained in an on-line repository). Specify constraints on the system design imposed by external standards, regulatory requirements, or project limitations."
