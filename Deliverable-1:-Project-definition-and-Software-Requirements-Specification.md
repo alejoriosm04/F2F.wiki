@@ -27,7 +27,7 @@
 
 [//]: # "Delineate the purpose of the software to be specified. Define the reason(s) for which the software is being developed or modified."
 
-The purpose of the FridgeToFeast project is to address the common issue of not knowing what to cook with the ingredients available in one's kitchen. This issue often results in food wastage, unhealthy meal choices, or creative frustration. FridgeToFeast is developed to offer a solution by using generative artificial intelligence to customize recipes based on the user's provided ingredients. The project aims to mitigate food waste, encourage healthier eating habits, and ignite culinary creativity. FridgeToFeast is designed to assist busy individuals in meal planning, cater to culinary enthusiasts seeking diverse recipes, and support individuals aiming to enhance their dietary habits.
+The purpose of the FridgeToFeast project is to address the common issue of not knowing what to cook with the ingredients available in one's kitchen. This issue often results in food wastage, unhealthy meal choices, or creative frustration. FridgeToFeast is developed to offer a solution by using generative artificial intelligence. The project aims to mitigate food waste, encourage healthier eating habits, and ignite culinary creativity. FridgeToFeast is designed to assist busy individuals in meal planning, cater to culinary enthusiasts seeking diverse recipes, and support individuals aiming to enhance their dietary habits.
 
 ### 1.2 Scope
 
