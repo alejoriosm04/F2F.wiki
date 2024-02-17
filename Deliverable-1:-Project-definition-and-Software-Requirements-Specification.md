@@ -275,11 +275,20 @@ Each team must define at least 5 logical database requirements."
 In the context of the FridgeToFeast web application, the database will be utilized under the following scenarios, each with varying frequencies of data access.
 
 1. **User Information**
-   - **Access Frequency**: High for reads (login, user interface personalization), medium for writes (profile updates).
-   - **Suggested Optimization**: Indexes on identification and email columns, caching of user profiles.
+   - **Access Frequency**: High for reads (login, user interface personalization), medium for writes (profile updates)
+
+2. **Kitchen Inventory**
+   - **Access Frequency**: High for both reads and writes (frequent updates, queries for recipe suggestions).
+
+3. **API Request Logging and Data Management**
+   - **Access Frequency for Logging**: High for writes. This includes logging each API request made for recipe suggestions, which is crucial for monitoring API usage, troubleshooting, and billing purposes.
+   - **Access Frequency for Analysis**: Moderate to high for reads. This involves analyzing logged data for insights into user behavior, recipe popularity, API performance, and to inform future improvements.
+   - **Data Management for AI-Generated Content**: Moderate for reads/writes. This includes caching AI-generated recipes to enhance performance by reducing redundant API calls and logging user interactions with these recipes for personalization and recommendation improvements.
+   
+4. **Favorites Recipes**
+   - **Access Frequency**: High for reads (users reviewing favorites), medium for writes (adding or removing favorites).
 
 
-1. Couples or families who have little time to cook
 
 1. Cooking enthusiasts with a wide-range of experience
 
