@@ -27,12 +27,7 @@
 
 [//]: # "Delineate the purpose of the software to be specified. Define the reason(s) for which the software is being developed or modified."
 
-We noticed it's common to not know what to cook out of what one has in the kitchen.
-The indecision can result in food going to waste, ordering probably less healthy food, or just being creatively frustrated.
-
-With the help of generative artificial intelligence, the FridgeToFeast web application will generate personalized recipes from a list of ingredients.
-
-It will help busy individuals who need to plan their meals, cooking enthusiasts with an exploratory desire, or people who want to change their diets.
+The purpose of the FridgeToFeast project is to address the common issue of not knowing what to cook with the ingredients available in one's kitchen. This indecision often leads to food wastage, potentially unhealthy food choices when ordering, or simply feeling creatively frustrated. The web application uses generative artificial intelligence to generate personalized recipes based on the user's list of ingredients. FridgeToFeast aims to prevent food waste, promote healthier eating habits, and inspire creativity in the kitchen. It caters to busy individuals needing meal planning assistance, culinary enthusiasts seeking new recipes, and those looking to improve their dietary habits.
 
 ### 1.2 Scope
 
