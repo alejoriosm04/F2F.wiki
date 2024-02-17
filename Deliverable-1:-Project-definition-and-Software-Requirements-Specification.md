@@ -184,6 +184,13 @@ Our software solution aims to enhance the cooking and meal planning experience f
 
    - OpenAI. (n.d.). *GPT - Sous-chef*. Retrieved from https://chat.openai.com/g/g-3VrgJ1GpH-sous-chef
 
+Also, there are some key points regarding food waste in America, presenting a concerning picture of how and why food is wasted. Here's a condensed overview:
+
+- Annually, the U.S. discards about 60 million tons (120 billion pounds) of food, nearly 40% of its food supply, equaling 325 pounds per person.
+- A significant reason for this waste is confusion over expiration labels, leading over 80% of Americans to discard still-good food.
+- Excessive purchasing habits and not fully using food contribute to the problem.
+- Food waste also poses a considerable environmental issue, accounting for 11% of global greenhouse gas emissions.
+
 ## 3. Specific requirements
 
 ### 3.1 External interfaces
