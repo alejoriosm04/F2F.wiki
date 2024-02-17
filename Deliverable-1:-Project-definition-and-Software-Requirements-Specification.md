@@ -69,7 +69,7 @@ f) Memory;
 g) Operations;
 h) Site adaptation requirements."
 
- *a)* System interfaces: The application relies on modern web browsers to render its interface accurately. It communicates with external APIs, such as OpenAI or Google, to generate recipe recommendations based on user input. These APIs serve as crucial interfaces for retrieving data and processing user requests.
+ ####a)### System interfaces: The application relies on modern web browsers to render its interface accurately. It communicates with external APIs, such as OpenAI or Google, to generate recipe recommendations based on user input. These APIs serve as crucial interfaces for retrieving data and processing user requests.
 
 *b)* User interfaces: FridgeToFeast features a responsive design optimized for various devices, including smartphones and desktop computers. User interactions are facilitated through intuitive interfaces, allowing users to easily input ingredients, view recipe recommendations, and manage their favorites.
 
