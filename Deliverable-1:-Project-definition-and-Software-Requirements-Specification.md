@@ -211,9 +211,21 @@ j) Data formats;
 k) Command formats;
 l) Endmessages."
 
-The program connects to OpenAI's API for the ChatGPT Large Language Model.
-This “chatbot” generated the recipe from the list of ingredients.
-Its output, returned as a JSON, is shown to the user.
+| Interface                  | Ingredient Input Interface    | Recipe Generation API         | User Data Storage             | FridgeToFeast Web Interface   |
+|----------------------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
+| **Name of item**           | Ingredient Input Interface    | Recipe Generation API         | User Data Storage             | FridgeToFeast Web Interface   |
+| **Description of purpose** | Allows users to input ingredients they have available. | Generates recipes based on input ingredients. | Stores user profiles, ingredient inputs, and saved recipes. | Main user interface for inputting ingredients, viewing recipes, and managing user profiles. |
+| **Source of input or destination of output** | User via web application. | Input from FridgeToFeast; output to FridgeToFeast web application. | Input from web application; output to web application for user profile and recipe retrieval. | User interaction; output displayed on user's device. |
+| **Valid range, accuracy, and/or tolerance** | Any valid food ingredient; input validation for spelling and relevance. | Dependent on API capabilities and ingredient database. | Structured data format; validation for data integrity. | Responsive design for various devices; user-friendly and accessible. |
+| **Units of measure** | Not applicable (textual input). | JSON format. | Database-specific formats (e.g., SQL, NoSQL). | Pixels for layout; seconds for response times. |
+| **Timing** | Real-time as users input their ingredients. | API call made after ingredient submission; response time dependent on API. | Continuous availability for read/write operations. | Real-time user interaction. |
+| **Relationships to other inputs/outputs** | Directly relates to recipe outputs. | Inputs are user-provided ingredients; output is recipes. | Interacts with all other interfaces for data storage and retrieval. | Central hub for all inputs and outputs. |
+| **Screen formats/organization** | Text input field with autocomplete for ingredient names. | Not applicable. | Not applicable. | Clean, intuitive layout with navigation menu, input fields, and recipe display areas. |
+| **Window formats/organization** | Embedded within the main application interface. | Not applicable. | Not applicable. | Modular design for different functions (e.g., ingredient input, recipe display). |
+| **Data formats** | Textual, possibly JSON for API submission. | JSON for both request and response. | SQL, NoSQL, or other database formats. | HTML, CSS, JavaScript for dynamic content. |
+| **Command formats** | Not applicable. | HTTP request with JSON payload. | Database query languages (e.g., SQL queries). | User actions through clicks, taps, and typing. |
+| **Endmessages** | Confirmation message upon submission. | JSON response containing recipes. | Success or error messages for database operations. | User feedback messages for actions (e.g., recipe saved, ingredient added). |
+
 
 ### 3.2 Functions
 
