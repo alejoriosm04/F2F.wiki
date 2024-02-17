@@ -298,6 +298,8 @@ Content of the video:
 
 ## 5. Project management
 
+- In the sidebar of the Wiki, you will find links to access each of the completed weeklys.
+
 > [!WARNING]
 > Pending! (High-level diagram).
 
