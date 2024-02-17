@@ -237,27 +237,27 @@ Each team must define at least 20 functional requirements."
 
 | Code  | Requirement                                                                                                                                             |
 |-------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FR001 | If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty. |
-| FR002 | After adding all ingredients, the web app should allow the user to write the request in a text box element.                                             |
-| FR003 | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.                                                 |
-| FR004 | When the Kitchen is updated, the system should save the timestamp in the database.                                                                      |
-| FR005 | As soon as the request is sent the web app shall be able to display from the LLM API answer the recipe if the ingredients were actually edible          |
-| FR006 | When the user wants a new recipe, the web app could allow choosing the kind of food to eat or cook.                                                     |
-| FR007 | If a new user wants to use the platform, the web app shall require signing up with email and password.                                                  |
-| FR008 | Upon entering, the authentication system should allow login associated with their email.                                                                |
-| FR009 | If the user wants to see statistics, the web app shall provide custom reports if there is data in the statistics section.                               |
-| FR010 | If the user wants to connect on different devices, the web app could be accessed on any modern cell phone or computer.                                  |
-| FR011 | When entering on a Monday, the web app should remind the user to update their Kitchen information.                                                      |
-| FR013 | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                    |
-| FR014 | When a recipe is generated the web app shall be able to display from the LLM API answer the recipe image                                                |
-| FR015 | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                  |
-| FR016 | When the user wants to generate a new report, the web app should provide custom reports if the last report was generated at least 15 days before.       |
-| FR017 | Upon entering, the authentication system should authorize access for allowed users only.                                                                |
-| FR018 | Before sending the request to an LLM API the system shall count all daily requests sent by the user                                                     |
-| FR019 | When a recipe is generated, the web app shall allow the user to mark the recipe as favourite.                                                           |
-| FR020 | If the user wants to unmark a favourite recipe, the web app shall allow this if the favourites list is not empty.                                       |
-| FR021 | Upon entering, the web app shall allow the user to see the favourites list in the favourites section.                                                   |
-| FR022 | While the application is loading, the web app should display an animation of a food item.                                                               |
+| FR01 | If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty. |
+| FR02 | After adding all ingredients, the web app should allow the user to write the request in a text box element.                                             |
+| FR03 | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.                                                 |
+| FR04 | When the Kitchen is updated, the system should save the timestamp in the database.                                                                      |
+| FR05 | As soon as the request is sent the web app shall be able to display from the LLM API answer the recipe if the ingredients were actually edible          |
+| FR06 | When the user wants a new recipe, the web app could allow choosing the kind of food to eat or cook.                                                     |
+| FR07 | If a new user wants to use the platform, the web app shall require signing up with email and password.                                                  |
+| FR08 | Upon entering, the authentication system should allow login associated with their email.                                                                |
+| FR09 | If the user wants to see statistics, the web app shall provide custom reports if there is data in the statistics section.                               |
+| FR10 | If the user wants to connect on different devices, the web app could be accessed on any modern cell phone or computer.                                  |
+| FR11 | When entering on a Monday, the web app should remind the user to update their Kitchen information.                                                      |
+| FR13 | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                    |
+| FR14 | When a recipe is generated the web app shall be able to display from the LLM API answer the recipe image                                                |
+| FR15 | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                  |
+| FR16 | When the user wants to generate a new report, the web app should provide custom reports if the last report was generated at least 15 days before.       |
+| FR17 | Upon entering, the authentication system should authorize access for allowed users only.                                                                |
+| FR18 | Before sending the request to an LLM API the system shall count all daily requests sent by the user                                                     |
+| FR19 | When a recipe is generated, the web app shall allow the user to mark the recipe as favourite.                                                           |
+| FR20 | If the user wants to unmark a favourite recipe, the web app shall allow this if the favourites list is not empty.                                       |
+| FR21 | Upon entering, the web app shall allow the user to see the favourites list in the favourites section.                                                   |
+| FR22 | While the application is loading, the web app should display an animation of a food item.                                                               |
 
 
 ### 3.3 Usability requirements
