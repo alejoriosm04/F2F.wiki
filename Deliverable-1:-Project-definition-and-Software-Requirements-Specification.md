@@ -147,7 +147,32 @@ k) Physical/mental considerations."
 
 It's common for APIs to have an hourly rate limit on requests.
 For example, Google's "Gemini" has a rate limit of 60 queries per minute.
-If too many users try to use the service at about the same time, it's possible that the request will rejected or it will time out.
+If too many users try to use the service at about the same time, it's possible that the request will rejected or it will time out
+
+In addition to the rate limit constraints commonly encountered with APIs, there are several other limitations that need to be considered during the development of FridgeToFeast:
+
+a) Regulatory policies: Compliance with regulatory policies regarding data privacy, user information handling, and other legal requirements may restrict certain features or functionalities of the application, necessitating careful consideration and adherence to relevant regulations.
+
+b) Hardware limitations: The application's performance may be influenced by hardware limitations, such as signal timing requirements or processing capabilities, which could impact its responsiveness and overall functionality.
+
+c) Interfaces to other applications: Integration with external applications or services may be subject to their specific interfaces and limitations, potentially affecting the seamless interaction between FridgeToFeast and these external platforms.
+
+d) Parallel operation: FridgeToFeast may face challenges related to parallel operation, particularly when handling a significant number of user requests concurrently. This could impact the application's scalability and ability to effectively manage concurrent user interactions.
+
+e) Audit functions: Implementing comprehensive audit functions may be constrained by factors such as the availability of data and the system's ability to track and analyze user interactions effectively, potentially limiting the depth and scope of audit capabilities.
+
+f) Control functions: Certain control functions within the application may be subject to limitations, affecting the extent to which the system can manage and optimize its operations efficiently.
+
+g) Signal handshake protocols: The application's communication protocols, such as XON-XOFF or ACK-NACK, may impose constraints on data transmission and reception, influencing the reliability and efficiency of communication between components.
+
+h) Quality requirements: Meeting quality requirements, such as reliability, scalability, and performance, may impose limitations on the design and implementation of FridgeToFeast, requiring careful consideration to ensure the application meets user expectations and standards.
+
+i) Criticality of the application: Depending on the criticality of the application, there may be additional constraints or requirements imposed to ensure its reliability, security, and availability, particularly in mission-critical or high-risk environments.
+
+j) Safety and security considerations: Compliance with safety and security standards and protocols is essential to protect user data and ensure the integrity and confidentiality of information transmitted and stored within the application.
+
+k) Physical/mental considerations: Consideration of physical and mental accessibility requirements is necessary to ensure the application is inclusive and accessible to users with disabilities or special needs, potentially imposing constraints on design and usability.
+
 
 ### 1.4 Definitions
 
