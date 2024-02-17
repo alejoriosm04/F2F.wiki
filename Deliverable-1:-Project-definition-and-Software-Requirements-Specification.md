@@ -306,7 +306,7 @@ e) Integrity constraints;
 f) Data retention requirements.
 Each team must define at least 5 logical database requirements."
 
-| ID   | Complete Requirement | Types of Information Used | Frequency of Use | Access Capabilities | Data Entities and Relationships | Integrity Constraints |
+| Code   | Complete Requirement | Types of Information Used | Frequency of Use | Access Capabilities | Data Entities and Relationships | Integrity Constraints |
 |------|----------------------|---------------------------|------------------|---------------------|---------------------------------|-----------------------|
 | LDR01 | The web application shall enable users to authenticate their account using their email address and password for access | Name, Email, Password (String data types) | High for reads during login; medium for writes during profile updates | Users can access and update their information; administrators have full access | User (Entity) | Email must be unique; Password stored securely |
 | LDR02 | If a user wants to view or update their kitchen inventory, then the web app shall allow the user to add, update, or delete ingredients. | Ingredient Name (String), Quantity (Float, Nullable), Unit (Integer, Nullable), Date Entered (Date) | High for both reads and writes (frequent updates, queries for recipe suggestions) | Users can manage their inventory; system processes it for recipe suggestions | Ingredient (Entity) related to User | Quantity and Unit can be null if not applicable; validation for ingredient names |
