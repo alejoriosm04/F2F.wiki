@@ -262,6 +262,7 @@ Each team must define at least 5 logical database requirements."
 > [!WARNING]
 > Pending!
 
+#### a) Types of information used by various functions
 | Function | Data Types and Descriptions |
 |----------|-----------------------------|
 | **Manage User Information** | - **Name**: String data type. Used to store the user's full name for personalization and communication purposes.<br>- **Age**: Integer data type. Used to provide age-appropriate recipe recommendations.<br>- **Date of Birth**: Date data type. Used to calculate the user's age and for potential birthday-related features.<br>- **Email**: String data type. Used as a unique identifier for the user's account and for communication purposes.<br>- **Password**: String data type. Used for securing the user's account. It is recommended to store passwords as hashed values for security. |
