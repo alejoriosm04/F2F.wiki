@@ -8,9 +8,9 @@ Link: https://eafit-my.sharepoint.com/:x:/g/personal/ariosm_eafit_edu_co/EacCUQF
 
 ## The 16 selected requirements
 
-![image](https://github.com/alejoriosm04/F2F/assets/65176988/9857e71b-8513-4675-bdd4-dc9176a7ae20)
-![image](https://github.com/alejoriosm04/F2F/assets/65176988/162402a4-514e-4aeb-b873-773ff77bd9df)
-![image](https://github.com/alejoriosm04/F2F/assets/65176988/af68fd80-b9dc-42de-a84a-656728a254e2)
+![image](https://github.com/alejoriosm04/F2F/assets/65176988/380e388e-7df8-446b-beea-717aff4dcf96)
+![image](https://github.com/alejoriosm04/F2F/assets/65176988/488ad0e9-353a-4d6a-b485-90e1face39cf)
+![image](https://github.com/alejoriosm04/F2F/assets/65176988/ec760c39-587e-4803-9c62-35082d95752c)
 
 ---
 
