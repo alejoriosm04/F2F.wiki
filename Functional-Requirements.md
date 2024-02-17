@@ -16,7 +16,7 @@ Link: https://eafit-my.sharepoint.com/:x:/g/personal/ariosm_eafit_edu_co/EacCUQF
 
 As text:
 
-1. If the user wants to add an ingredients to the request then the web app shall provide the user with the ability to write the ingredients if the list of items in their Kitchen is nonempty  
+1. (FR01) If the user wants to add an ingredients to the request then the web app shall provide the user with the ability to write the ingredients if the list of items in their Kitchen is nonempty.
 1. After the user has added all ingredients the web app should provide the user the ability to write the request  in the text box element 
 1. If the user wants to manage an ingredient then the web app shall provide the user with the ability to edit their Kitchen     
 1. When The Kitchen is updated the system should save the timestamp  in the database    
