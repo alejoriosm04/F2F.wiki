@@ -41,7 +41,7 @@ We will develop a web application named FridgeToFeast, which will serve as a per
 
 The primary functions of the software include:
 
-a) Recipe Generation: The software will function as a recipe recommendation system, utilizing generative artificial intelligence to create personalized recipes based on the ingredients provided by the user.
+a) Recipe Generation: The software will function as a recipe recommendation system, using generative artificial intelligence to create personalized recipes based on the ingredients provided by the user.
 
 b) Ingredient Management: Users will be able to edit and manage their list of ingredients to tailor recipe suggestions to their preferences and dietary restrictions.
 
