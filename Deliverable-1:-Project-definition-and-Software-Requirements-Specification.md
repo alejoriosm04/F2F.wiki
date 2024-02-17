@@ -271,6 +271,10 @@ Each team must define at least 5 logical database requirements."
 | **Provide Recipe Suggestions** | - **Recipe Name**: String data type. Used to store the name of the recipe suggested to the user.<br>- **Ingredient List**: String data type or a relation to the Ingredients entity. Used to specify which ingredients are needed for the recipe.<br>- **Description**: Text data type. Used to provide a brief overview of the recipe.<br>- **Request Parameters**: Text or various data types. Used to capture specific requirements for the recipe suggestion.<br>- **Generation Date**: Date data type. Used to record when the recipe suggestion was generated.<br>- **Recipe Image**: String data type (URL). Used to store a link to an image of the completed dish.<br>- **Favorite Status**: Boolean data type. Indicates whether the recipe is marked as a favorite by the user. |
 | **Log OpenAI API Requests** | - **Log ID**: Integer data type. A unique identifier for each log entry.<br>- **User ID**: Integer or String data type. Used to link each API request log to a specific user.<br>- **Timestamp of Request**: Timestamp data type. Used to record the exact date and time when each request to OpenAI's API is made. |
 
+#### b) Frequency of use
+In the context of the FridgeToFeast web application, the database will be utilized under the following scenarios, each with varying frequencies of data access.
+
+
 
 ### 3.6 Design constraints
 
