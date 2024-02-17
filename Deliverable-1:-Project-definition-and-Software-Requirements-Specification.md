@@ -167,7 +167,7 @@ In addition to the rate limit constraints commonly encountered with APIs, there 
 
 **h) Quality requirements:** Meeting quality requirements, such as reliability, scalability, and performance, may impose limitations on the design and implementation of FridgeToFeast, requiring careful consideration to ensure the application meets user expectations and standards.
 
-**i) Criticality of the application:** Depending on the criticality of the application, there may be additional constraints or requirements imposed to ensure its reliability, security, and availability, particularly in mission-critical or high-risk environments.
+**i) Criticality of the application:** The criticality of the application lies in its ability to provide accurate and timely recommendations for personalized recipes, as well as its capacity to ensure user data privacy and security.
 
 **j) Safety and security considerations:** Compliance with safety and security standards and protocols is essential to protect user data and ensure the integrity and confidentiality of information transmitted and stored within the application.
 
