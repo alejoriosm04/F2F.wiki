@@ -331,9 +331,6 @@ Each team must define at least 5 logical database requirements."
 
 ## 4. Video
 
-> [!WARNING]
-> Pending!
->
 [//]: # "Add the link to the video, ensuring access: YouTube, Vimeo.
 All members must appear in the video.
  Video length: minimum 5 minutes - maximum 10 minutes.
@@ -342,6 +339,8 @@ Content of the video:
     • Problem / opportunity / need.
     • Team members.
     • Top 12 functional requirements (prioritization activity must be done first)."
+
+<https://www.youtube.com/watch?v=lxi5NILhVKY>
 
 ## 5. Project management
 
