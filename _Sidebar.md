@@ -3,9 +3,10 @@
     1. [Weekly 1: 2024-01-30](https://github.com/alejoriosm04/F2F/wiki/Weekly-1:-2024%E2%80%9001%E2%80%9030)
     1. [Weekly 2: 2024-02-07](https://github.com/alejoriosm04/F2F/wiki/Weekly-2:-2024%E2%80%9002%E2%80%9007)
     1. [Weekly 3: 2024-02-12](https://github.com/alejoriosm04/F2F/wiki/Weekly-3:-2024%E2%80%9002%E2%80%9012)
+    1. [Weekly 4: 2024-02-26](https://github.com/alejoriosm04/F2F/wiki/Retrospective-1:-2024-02-26)
     1. [Template](https://github.com/alejoriosm04/F2F/wiki/Template-for-weekly-meeting-report)
 1. Retrospective
-    1. Due after defense of deliverable 1.
+    1. [Retrospective 1](https://github.com/alejoriosm04/F2F/wiki/Retrospective-1:-2024-02-26)
 
 ## Activities
 1. [Team members](https://github.com/alejoriosm04/F2F/wiki/Team-members)
