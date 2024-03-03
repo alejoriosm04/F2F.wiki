@@ -5,7 +5,6 @@
     3. [Weekly 3: 2024-02-12](https://github.com/alejoriosm04/F2F/wiki/Weekly-3:-2024%E2%80%9002%E2%80%9012)
     4. [Weekly 4: 2024-02-22](https://github.com/alejoriosm04/F2F/wiki/Weekly-4:-2024%E2%80%9002%E2%80%9022)
     5. [Weekly 5: 2024-02-27](https://github.com/alejoriosm04/F2F/wiki/Weekly-5:-2024%E2%80%9002%E2%80%9027)
-    6. [Template](https://github.com/alejoriosm04/F2F/wiki/Template-for-weekly-meeting-report)
 2. Retrospective
     1. [Retrospective 1](https://github.com/alejoriosm04/F2F/wiki/Retrospective-1:-2024%E2%80%9002%E2%80%9026)
 
@@ -22,3 +21,6 @@
 ## Deliverables
 1. [Deliverable 1: Project definition and Software Requirements
    Specification](https://github.com/alejoriosm04/F2F/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
+
+## Templates
+ 1. [For weekly meetings](https://github.com/alejoriosm04/F2F/wiki/Template-for-weekly-meeting-report)
