@@ -24,3 +24,4 @@
 
 ## Templates
  1. [For weekly meetings](https://github.com/alejoriosm04/F2F/wiki/Template-for-weekly-meeting-report)
+ 2. [For retrospective meetings](https://github.com/alejoriosm04/F2F/wiki/Template-for-retrospective-meeting)
