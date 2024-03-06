@@ -5,6 +5,7 @@
     3. [Weekly 3: 2024-02-12](https://github.com/alejoriosm04/F2F/wiki/Weekly-3:-2024%E2%80%9002%E2%80%9012)
     4. [Weekly 4: 2024-02-22](https://github.com/alejoriosm04/F2F/wiki/Weekly-4:-2024%E2%80%9002%E2%80%9022)
     5. [Weekly 5: 2024-02-27](https://github.com/alejoriosm04/F2F/wiki/Weekly-5:-2024%E2%80%9002%E2%80%9027)
+    6. [Weekly 6: 2024-03-05](https://github.com/alejoriosm04/F2F/wiki/Weekly-6:-2024%E2%80%9003%E2%80%9005)
 2. Retrospective
     1. [Retrospective 1](https://github.com/alejoriosm04/F2F/wiki/Retrospective-1:-2024%E2%80%9002%E2%80%9026)
 
