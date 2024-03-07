@@ -15,5 +15,13 @@
 ### 1.3 Data Model
 ## 2. Mockups
 ## 3. Repository
+1. [`requirements.txt`](https://github.com/alejoriosm04/F2F/blob/main/requirements.txt).
+
+   Generated with the [`pipreqs`](https://pypi.org/project/pipreqs/) package
+   (which only includes packages that have been imported in the project).
+
+2. [`README.md`](https://github.com/alejoriosm04/F2F/blob/main/README.md) with
+   installation instructions.
+
 ## 4. Video
 ## 5. Project management
