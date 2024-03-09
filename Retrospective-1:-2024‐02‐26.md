@@ -1,5 +1,5 @@
 ## What should we keep doing (best practices)?
-1. Short meetings that don't take longer than the alloted time.
+1. Short meetings that don't take longer than the allotted time.
 	 We didn't start out that way, but it fortunately became the norm.
 1. Everyone understands the project as a whole.
 	 We are all capable of presenting it to an audience.
