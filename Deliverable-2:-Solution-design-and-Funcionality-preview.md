@@ -17,6 +17,11 @@ networks.We try to adhere to the graphical notation standards of UML. For each t
 
 ### 1.2 Component Diagram
 ### 1.3 Data Model
+![Data model diagram](<images/deliverable-2/FridgeToFeast (F2F) - Data Model.png>
+"Designed using dbdiagram.io.
+In fact, here's the URL, if you care to figure out how to copy it:
+https://dbdiagram.io/d/FridgeToFeast-F2F-Data-Model-65ecb480b1f3d4062c8624e5")
+
 ## 2. Mockups
 ## 3. Repository
 1. [`requirements.txt`](https://github.com/alejoriosm04/F2F/blob/main/requirements.txt).
