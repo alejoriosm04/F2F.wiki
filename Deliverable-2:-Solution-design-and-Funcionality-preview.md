@@ -12,8 +12,9 @@
 ## 1. Architecture & Data
 ### 1.1 Deployment Diagram
 ![Deployment diagram](<images/deliverable-2/Deployment diagram.drawio.png>
-"Shows the various elements of the system. Includes hardware, software, and
-networks.We try to adhere to the graphical notation standards of UML. For each technology, we try to specify the version.")
+"Includes hardware, software, and networks.
+We tried to adhere to the graphical notation standards of UML.
+For each technology, we tried to specify the version.")
 
 ### 1.2 Component Diagram
 ### 1.3 Data Model
