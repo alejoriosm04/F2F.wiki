@@ -11,7 +11,7 @@
 ---
 ## 1. Architecture & Data
 ### 1.1 Deployment Diagram
-![Deployment diagram](<images/deliverable-2/Deployment diagram.drawio.png>
+![Deployment diagram](<images/deliverable-2/FridgeToFeast (F2F) - Deployment Diagram.png>
 "Includes hardware, software, and networks.
 We tried to adhere to the graphical notation standards of UML.
 For each technology, we tried to specify the version.")
