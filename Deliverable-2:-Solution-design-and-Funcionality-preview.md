@@ -17,6 +17,9 @@ We tried to adhere to the graphical notation standards of UML.
 For each technology, we tried to specify the version.")
 
 ### 1.2 Component Diagram
+![Component diagram](<images/deliverable-2/FridgeToFeast (F2F) - Component Diagram.jpg>
+"Depicts the software modules and their dependency relationships.")
+
 ### 1.3 Data Model
 ![Data model diagram](<images/deliverable-2/FridgeToFeast (F2F) - Data Model.png>
 "Designed using dbdiagram.io.
