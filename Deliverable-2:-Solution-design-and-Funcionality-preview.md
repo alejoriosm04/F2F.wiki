@@ -38,3 +38,10 @@ https://dbdiagram.io/d/FridgeToFeast-F2F-Data-Model-65ecb480b1f3d4062c8624e5")
 
 ## 4. Video
 ## 5. Project management
+
+1. Weekly meetings and Retrospective.
+    1. [Weekly 4: 2024-02-22](https://github.com/alejoriosm04/F2F/wiki/Weekly-4:-2024%E2%80%9002%E2%80%9022)
+    2. [Weekly 5: 2024-02-27](https://github.com/alejoriosm04/F2F/wiki/Weekly-5:-2024%E2%80%9002%E2%80%9027)
+    3. [Weekly 6: 2024-03-05](https://github.com/alejoriosm04/F2F/wiki/Weekly-6:-2024%E2%80%9003%E2%80%9005)
+    4. [Weekly 7: 2024-03-11](https://github.com/alejoriosm04/F2F/wiki/Weekly-7:-2024%E2%80%9003%E2%80%9011)
+1. See [Backlog](https://github.com/users/alejoriosm04/projects/1)
