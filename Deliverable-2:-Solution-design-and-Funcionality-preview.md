@@ -37,6 +37,9 @@ https://dbdiagram.io/d/FridgeToFeast-F2F-Data-Model-65ecb480b1f3d4062c8624e5")
    installation instructions.
 
 ## 4. Video
+
+<https://www.youtube.com/watch?v=3f4RYj5Hgo0>
+
 ## 5. Project management
 
 1. Weekly meetings and Retrospective.
