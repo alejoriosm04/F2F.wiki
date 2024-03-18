@@ -27,6 +27,13 @@ In fact, here's the URL, if you care to figure out how to copy it:
 https://dbdiagram.io/d/FridgeToFeast-F2F-Data-Model-65ecb480b1f3d4062c8624e5")
 
 ## 2. Mockups
+
+![01.Intro](images/deliverable-2/01.Intro.png)
+
+![02.Home](images/deliverable-2/02.Home.png)
+
+![03.Kitchen](images/deliverable-2/03.Kitchen.png)
+
 ## 3. Repository
 1. [`requirements.txt`](https://github.com/alejoriosm04/F2F/blob/main/requirements.txt).
 
