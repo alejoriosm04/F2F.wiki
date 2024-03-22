@@ -1,5 +1,5 @@
 
-## About F2F
+## About FridgeToFeast
 
 At FridgeToFeast, we want to provide practical solutions to meet various dietary needs. From families seeking healthy and diverse meals to busy individuals who are looking for efficient meal planning, and cooking enthusiasts who want to create personalized recipes with the available ingredients. Our main purpose is to improve nutrition, save time, and reduce food waste.
 
@@ -8,6 +8,6 @@ Our web application, powered by artificial intelligence, simplifies meal plannin
 
 Feel free to try out our web app for healthier, more convenient, and mindful eating. At FridgeToFeast, we're here to make your kitchen life easier and help you enjoy delicious meals with what you already have in your fridge.
 
-## F2F Mockup
+## FridgeToFeast Mockup
 
 Link: <https://figma.fun/wnEirg>

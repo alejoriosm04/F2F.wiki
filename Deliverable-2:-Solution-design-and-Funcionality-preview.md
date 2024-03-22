@@ -11,17 +11,17 @@
 ---
 ## 1. Architecture & Data
 ### 1.1 Deployment Diagram
-![Deployment diagram](<images/deliverable-2/FridgeToFeast (F2F) - Deployment Diagram.png>
+![Deployment diagram](<images/deliverable-2/FridgeToFeast - Deployment Diagram.png>
 "Includes hardware, software, and networks.
 We tried to adhere to the graphical notation standards of UML.
 For each technology, we tried to specify the version.")
 
 ### 1.2 Component Diagram
-![Component diagram](<images/deliverable-2/FridgeToFeast (F2F) - Component Diagram.jpg>
+![Component diagram](<images/deliverable-2/FridgeToFeast - Component Diagram.jpg>
 "Depicts the software modules and their dependency relationships.")
 
 ### 1.3 Data Model
-![Data model diagram](<images/deliverable-2/FridgeToFeast (F2F) - Data Model.png>
+![Data model diagram](<images/deliverable-2/FridgeToFeast - Data Model.png>
 "Designed using dbdiagram.io.
 In fact, here's the URL, if you care to figure out how to copy it:
 https://dbdiagram.io/d/FridgeToFeast-F2F-Data-Model-65ecb480b1f3d4062c8624e5")

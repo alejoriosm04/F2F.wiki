@@ -1,1 +1,1 @@
-Welcome to the F2F wiki! Navigate using the sidebar ➡️.
+Welcome to the FridgeToFeast wiki! Navigate using the sidebar ➡️.
