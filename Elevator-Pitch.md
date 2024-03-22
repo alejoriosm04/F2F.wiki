@@ -1,4 +1,8 @@
-Pardon our Spanish:
+> [!WARNING]
+> The following content is written entirely in Spanish.
+> Proceda bajo su propio riesgo.
+
+## Demo 1 (Alejandro)
 
 > Imagina este escenario cotidiano: son las 7 de la mañana, te estás preparando para un largo día en la universidad o el trabajo, y la pregunta de siempre surge, “¿Qué llevo para el almuerzo?”. Con FridgeToFeast, esa pregunta se convierte en una oportunidad emocionante. Nuestra misión es simple: mejorar la nutrición, ahorrar tiempo precioso y reducir drásticamente el desperdicio de alimentos.
 >
@@ -6,10 +10,8 @@ Pardon our Spanish:
 >
 > Desde un desayuno rápido antes de salir de casa hasta la coca del almuerzo que te acompaña a la universidad o el trabajo, FridgeToFeast te ayuda a hacer de la comida un momento destacado del día, sin estrés ni desperdicio. Únete a nosotros en FridgeToFeast para un enfoque más saludable y sostenible de la planificación de comidas. Descubre el placer de cocinar con lo que ya tienes en tu refrigerador y convierte cada comida en una celebración de sabor y bienestar. Prueba nuestra aplicación web hoy.
 
+## Demo 2 (Danniela)
 
-
-
-Elevator Pitch 2.0:
 > Imagina este escenario cotidiano: son las 7 de la mañana, te estás preparando para un largo día en la universidad o en el trabajo, y la pregunta inevitable surge, “¿Qué llevo para el almuerzo?”. ¡Pero no te preocupes más! Con FridgeToFeast, esa pregunta se convierte en una oportunidad emocionante para explorar nuevas opciones que te ayudan a ahorrar tiempo.
 >
 > Nuestra misión va más allá de solo dar recetas de comida; se trata de transformar tu experiencia culinaria diaria. ¿Sabías que, según estudios recientes, las personas desperdician hasta un 20% de los alimentos que compran? En el vertiginoso ritmo de nuestra vida diaria, es fácil caer en elecciones poco saludables o malgastar comida sin necesidad. ¡Pero ahí es donde entra en juego FridgeToFeast con su innovadora solución!
