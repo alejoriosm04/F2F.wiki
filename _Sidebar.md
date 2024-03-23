@@ -10,6 +10,7 @@
     8. [Weekly 8: 2024-03-19](https://github.com/alejoriosm04/F2F/wiki/Weekly-8:-2024%E2%80%9003%E2%80%9019)
 2. Retrospective
     1. [Retrospective 1](https://github.com/alejoriosm04/F2F/wiki/Retrospective-1:-2024%E2%80%9002%E2%80%9026)
+    2. [Retrospective 2](https://github.com/alejoriosm04/F2F/wiki/Retrospective-2:-2024%E2%80%9003%E2%80%9023)
 
 ## Activities
 1. [Team members](https://github.com/alejoriosm04/F2F/wiki/Team-members)
