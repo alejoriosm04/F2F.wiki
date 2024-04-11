@@ -22,6 +22,7 @@
 6. [Domain Model](https://github.com/alejoriosm04/F2F/wiki/Domain-Model)
 7. [Elevator Pitch](https://github.com/alejoriosm04/F2F/wiki/Elevator-Pitch)
 8. [High Level Diagram](https://github.com/alejoriosm04/F2F/wiki/High-Level-Diagram)
+9. [UI Kit Activity](https://github.com/alejoriosm04/F2F/wiki/UI-Kit-Activity)
 
 ## Deliverables
 1. [Deliverable 1: Project definition and Software Requirements
