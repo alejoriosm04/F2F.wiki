@@ -4,6 +4,11 @@
 
 Created and exported with [Adobe Color](https://color.adobe.com/).
 
+* * *
+
+> [!NOTE]
+> We could take [Doordash's color palette](https://www.doordash.com/) as a starting point.
+
 
 ## Font
 
