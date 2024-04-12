@@ -42,6 +42,13 @@ Some ideas (still not solid):
 
 ## Logo
 
+> [!NOTE]
+> AI-generated images (Microsoft Image Creator).
+
+### First version
+
 ![Prompt was "A logo for a web app that generates recipes. It must say FTF in a sans serif font below the main logo. Make it colorful but not overfill the image. It's not a horror vacui"](./images/deliverable-3/logo-ai.jpeg)
 
-AI-generated image (Microsoft Image Creator).
+### Generated during weekly meeting (Sara's idea)
+
+![Prompt was "A logo for a web app that generates recipes. It must say FTF in a sans serif font below the main logo. Make it colorful but not overfill the image. It's not a horror vacui. Put a cute ratoutouille (i dont speak french) in the center with a chef hat."](./images/deliverable-3/logo-ai-mouse.jpeg)
