@@ -18,6 +18,14 @@ Glory at [Google Fonts](https://fonts.google.com/specimen/Glory).
 
 Licensed under the [Open Font License](https://openfontlicense.org/).
 
+* * *
+
+Other font ideas (not necessarily for body text):
+
+1. [Montserrat](https://fonts.google.com/specimen/Montserrat) (Alejandro)
+
+2. [Comic Neue](https://fonts.google.com/specimen/Comic+Neue) (Sara)
+
 
 ## Slogan
 
