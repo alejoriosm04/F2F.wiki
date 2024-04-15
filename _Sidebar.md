@@ -29,6 +29,7 @@
 1. [Deliverable 1: Project definition and Software Requirements
    Specification](https://github.com/alejoriosm04/F2F/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
 2. [Deliverable 2: Solution design and Funcionality preview](https://github.com/alejoriosm04/F2F/wiki/Deliverable-2:-Solution-design-and-Funcionality-preview)
+3. [Deliverable 3: MVP](https://github.com/alejoriosm04/F2F/wiki/Deliverable-3:-MVP)
 
 ## Templates
  1. [For weekly meetings](https://github.com/alejoriosm04/F2F/wiki/Template-for-weekly-meeting-report)
