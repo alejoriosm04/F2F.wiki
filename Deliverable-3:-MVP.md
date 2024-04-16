@@ -20,7 +20,7 @@
     sprint. Indicate explicitly (with text or in the diagram itself) what
     changes were made (if any)"
 
-![Deployment diagram](<images/deliverable-3/ftf-deployment-e3.png>)
+![Deployment diagram](images/deliverable-3/ftf-deployment-d3.png)
 
 #### What changed  <!-- omit from toc -->
 
@@ -45,7 +45,7 @@
     overview and providing descriptions for each module. Indicate explicitly
     (with text or in the diagram itself) what changes were made (if any)"
 
-![Component diagram](<images/deliverable-3/ftf-component-e3.jpg>)
+![Component diagram](images/deliverable-3/ftf-component-d3.jpg)
 
 #### Architectural overview <!-- omit from toc -->
 
