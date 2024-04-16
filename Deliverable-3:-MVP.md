@@ -131,6 +131,21 @@ were made (if any)"
 Slogan, and screenshots of the main interfaces of the product in which it is
 evident that the elements of your brand identity are already integrated"
 
+### Logo <!-- omit from toc -->
+
+<!-- Image size: https://www.markdownguide.org/hacks/#image-size -->
+<!-- Note that the linked image is 1024×1024 pixels. -->
+<img src="images/deliverable-3/logo-ai-mouse.jpeg" width="256">
+
+### Slogan <!-- omit from toc -->
+
+> _Harness your food._
+
+### Screenshots from application <!-- omit from toc -->
+
+> [!WARNING]
+> Pending!
+
 ## 3. Repository
 
 [//]: # "Update the GitHub repository with commits from each team member. Ensure
