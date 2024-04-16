@@ -171,12 +171,17 @@ Product Owner's and/or potential users' perceptions [00:01:00 minutes]."
 [//]: # "Requirements in the requested structure and with acceptance criteria,
 updated status, tasks and responsible individuals."
 
+Sprint backlog: <https://github.com/users/alejoriosm04/projects/1/views/3?filterQuery=iteration%3A%22Iteration+3%22>
+
 ### 5.2. Weekly Meetings
 
 [//]: # "Record weekly meetings (each student should answer: What did you do
 last week? What are you going to do this week? Are there any obstacles in the
 way?). Meetings with the Product Owner must be recorded. Follow-up activities
 with project managers should be participated in and recorded"
+
+1. [Weekly 9: 2024-04-04](https://github.com/alejoriosm04/F2F/wiki/Weekly-9:-2024%E2%80%9004%E2%80%9004)
+2. [Weekly 10: 2024‐04‐11](https://github.com/alejoriosm04/F2F/wiki/Weekly-10:-2024%E2%80%9004%E2%80%9011)
 
 ### 5.3. Retrospective
 
