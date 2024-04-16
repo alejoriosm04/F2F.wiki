@@ -45,8 +45,24 @@
     overview and providing descriptions for each module. Indicate explicitly
     (with text or in the diagram itself) what changes were made (if any)"
 
-<!-- ![Component diagram](<images/deliverable-3/FridgeToFeast - Component
-Diagram.jpg> "Depicts the software modules and their dependency relationships.") -->
+![Component diagram](<images/deliverable-3/ftf-component-e3.jpg>)
+
+#### Architectural overview <!-- omit from toc -->
+
+We use an MVC architecture where each component is, for the most part, directly
+mapped to a Django "app".
+
+#### Module descriptions <!-- omit from toc -->
+
+1. Authentication: Handles the sign-up, login, logout, and session.
+2. Recipes: Generates and displays recipes and their corresponding images.
+3. Kitchen: Creates ingredients and reminds user to update it.
+4. Statistics: Generates and shows a report.
+5. User: Handles editing and deleting accounts.
+
+#### What changed  <!-- omit from toc -->
+
+No changes.
 
 ### 1.3. Data Model
 
