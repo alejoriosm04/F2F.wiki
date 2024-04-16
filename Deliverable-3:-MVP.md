@@ -20,10 +20,22 @@
     sprint. Indicate explicitly (with text or in the diagram itself) what
     changes were made (if any)"
 
-<!-- ![Deployment diagram](<images/deliverable-3/FridgeToFeast - Deployment
-Diagram.png> "Includes hardware, software, and networks. We tried to adhere to
-the graphical notation standards of UML. For each technology, we tried to
-specify the version.") -->
+![Deployment diagram](<images/deliverable-3/ftf-deployment-e3.png>)
+
+#### What changed  <!-- omit from toc -->
+
+1. Added the gunicorn and nginx to Programs.
+2. Added "dall-e-2" model to API node along gpt-3.5-turbo.
+3. Specified the PostgreSQL version.
+4. Specified operating version system (was "Ubuntu Jammy", now is "Ubuntu
+   22.04.1").
+5. Switched from an AWS EC2 instance to an Oracle Cloud instance.
+6. Updated libraries:
+   1. Removed pandas and pillow.
+   2. Specified matplotlib version.
+   2. Added dotenv, openai, and django-bootstrap.
+7. Changed "ChatGPT 3.5" to "gpt-3.5-turbo".
+8. Downgraded to Python 3.10.12 from Python 3.11.1.
 
 ### 1.2. Component Diagram
 
