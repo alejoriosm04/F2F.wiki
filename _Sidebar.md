@@ -1,3 +1,8 @@
+## Deliverables
+1. [[Deliverable 1: Project definition and Software Requirements Specification]]
+2. [[Deliverable 2: Solution design and Funcionality preview]]
+3. [[Deliverable 3: MVP]]
+
 ## Reports
 1. Weekly meetings
     1. [[Weekly 1: 2024‐01‐30]]
@@ -25,11 +30,6 @@
 7. [[Elevator Pitch]]
 8. [[High Level Diagram]]
 9. [[UI Kit Activity]]
-
-## Deliverables
-1. [[Deliverable 1: Project definition and Software Requirements Specification]]
-2. [[Deliverable 2: Solution design and Funcionality preview]]
-3. [[Deliverable 3: MVP]]
 
 ## Templates
  1. [[For weekly meetings|Template for weekly meeting report]]
