@@ -131,6 +131,17 @@ were made (if any)"
 Slogan, and screenshots of the main interfaces of the product in which it is
 evident that the elements of your brand identity are already integrated"
 
+### Color palette <!-- omit from toc -->
+
+<img src="images/deliverable-3/color-palette.jpeg" width="428">
+
+### Font <!-- omit from toc -->
+
+Glory at [Google Fonts](https://fonts.google.com/specimen/Glory). Licensed under
+the [Open Font License](https://openfontlicense.org/).
+
+![Font sample of Glory.](./images/deliverable-3/glory-font-sample.png)
+
 ### Logo <!-- omit from toc -->
 
 <!-- Image size: https://www.markdownguide.org/hacks/#image-size -->
