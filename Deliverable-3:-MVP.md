@@ -146,7 +146,7 @@ the [Open Font License](https://openfontlicense.org/).
 
 <!-- Image size: https://www.markdownguide.org/hacks/#image-size -->
 <!-- Note that the linked image is 1024×1024 pixels. -->
-<img src="images/deliverable-3/logo-ai-mouse.jpeg" width="256">
+<img src="images/deliverable-3/logo-ai.jpeg" width="256">
 
 ### Slogan <!-- omit from toc -->
 
