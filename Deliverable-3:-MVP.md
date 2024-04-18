@@ -182,6 +182,7 @@ with project managers should be participated in and recorded"
 
 1. [Weekly 9: 2024-04-04](https://github.com/alejoriosm04/F2F/wiki/Weekly-9:-2024%E2%80%9004%E2%80%9004)
 2. [Weekly 10: 2024‐04‐11](https://github.com/alejoriosm04/F2F/wiki/Weekly-10:-2024%E2%80%9004%E2%80%9011)
+3. [Weekly 11: 2024‐04‐16](https://github.com/alejoriosm04/F2F/wiki/Weekly-11:-2024%E2%80%9004%E2%80%9016)
 
 ### 5.3. Retrospective
 
