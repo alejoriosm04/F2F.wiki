@@ -73,6 +73,17 @@ were made (if any)"
 
 ![Data model diagram](images/deliverable-3/ftf-data-d3.png)
 
+#### What changed  <!-- omit from toc -->
+
+1. Fixed the relationship between `Ingredient.user_id` and `User.id` (was
+   `User.username`).
+2. Removed the fields `first_name`, `last_name`, `is_staff`, `is_active`,
+   `is_superuser`, `date_joined` from the User table as they were not that
+   important to represent our system, but they still exist as fields in Django's
+   default User model.
+3. Removed the fields `unit_count` and `measurement_unit` from the Ingredient
+   table.
+
 #### Data dictionary  <!-- omit from toc -->
 
 ##### User <!-- omit from toc -->
@@ -112,17 +123,6 @@ were made (if any)"
 |--:|:----------------|:----------|:-------------------------------------------------------------|
 | 1 | recipe_id       | int       | Id of a generated recipe.                                    |
 | 2 | ingredient_name | varchar   | Name of the ingredient at the time the recipe was generated. |
-
-#### What changed  <!-- omit from toc -->
-
-1. Fixed the relationship between `Ingredient.user_id` and `User.id` (was
-   `User.username`).
-2. Removed the fields `first_name`, `last_name`, `is_staff`, `is_active`,
-   `is_superuser`, `date_joined` from the User table as they were not that
-   important to represent our system, but they still exist as fields in Django's
-   default User model.
-3. Removed the fields `unit_count` and `measurement_unit` from the Ingredient
-   table.
 
 ## 2. Corporate Image
 
