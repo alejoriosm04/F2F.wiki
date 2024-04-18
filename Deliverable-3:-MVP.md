@@ -200,9 +200,9 @@ last week? What are you going to do this week? Are there any obstacles in the
 way?). Meetings with the Product Owner must be recorded. Follow-up activities
 with project managers should be participated in and recorded"
 
-1. [Weekly 9: 2024-04-04](./Weekly-9:-2024‐04‐04.md)
-2. [Weekly 10: 2024‐04‐11](./Weekly-10:-2024‐04‐11.md)
-3. [Weekly 11: 2024‐04‐16](./Weekly-11:-2024‐04‐16.md)
+1. [[Weekly 9: 2024-04-04]]
+2. [[Weekly 10: 2024‐04‐11]]
+3. [[Weekly 11: 2024‐04‐16]]
 
 ### 5.3. Retrospective
 
