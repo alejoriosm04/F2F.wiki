@@ -143,8 +143,17 @@ evident that the elements of your brand identity are already integrated"
 
 ### Screenshots from application <!-- omit from toc -->
 
-> [!WARNING]
-> Pending!
+#### Main screen <!-- omit from toc -->
+
+![Main screen](./images/deliverable-3/sc/ftf-main.png)
+
+#### Kitchen <!-- omit from toc -->
+
+![Kitchen screen](./images/deliverable-3/sc/ftf-kitchen.png)
+
+#### Recipe <!-- omit from toc -->
+
+![Recipe screen](./images/deliverable-3/sc/ftf-recipe.png)
 
 ## 3. Repository
 
