@@ -133,24 +133,31 @@ evident that the elements of your brand identity are already integrated"
 
 ### Color palette <!-- omit from toc -->
 
-<img src="images/deliverable-3/color-palette.jpeg" width="428">
+![Color palette](./images/ui-kit/6-palette.png)
 
-### Font <!-- omit from toc -->
+A complementary `.ase` file can be downloaded from
+[here](./static/color-palette.ase).
 
-Glory at [Google Fonts](https://fonts.google.com/specimen/Glory). Licensed under
-the [Open Font License](https://openfontlicense.org/).
+### Fonts <!-- omit from toc -->
 
-![Font sample of Glory.](./images/deliverable-3/glory-font-sample.png)
+![Fonts](./images/ui-kit/5-fonts.png "Glory and Montserrat.")
+
+[Glory](https://fonts.google.com/specimen/Glory) and
+[Montserrat](https://fonts.google.com/specimen/Montserrat) are both licensed
+under the [Open Font License](https://openfontlicense.org/).
 
 ### Logo <!-- omit from toc -->
 
-<!-- Image size: https://www.markdownguide.org/hacks/#image-size -->
-<!-- Note that the linked image is 1024×1024 pixels. -->
-<img src="images/deliverable-3/logo-ai.jpeg" width="256">
+![Logo](./images/ui-kit/4-logo.png "Imagotype, isotype, and logotype.")
+
+Generated with Microsoft Image Creator.
 
 ### Slogan <!-- omit from toc -->
 
-> _Harness your food._
+![Slogan](./images/ui-kit/2-slogan.png "Make the most of your food.")
+
+We want to emphasize that our app uses the ingredients you already have so that
+they don't go to waste.
 
 ### Screenshots from application <!-- omit from toc -->
 
