@@ -178,6 +178,14 @@ they don't go to waste.
 [//]: # "Update the GitHub repository with commits from each team member. Ensure
 that each commit includes descriptive and clear comments."
 
+1. [`requirements.txt`](https://github.com/alejoriosm04/F2F/blob/main/requirements.txt).
+
+   Generated with the [`pipreqs`](https://pypi.org/project/pipreqs/) package
+   (which only includes packages that have been imported in the project).
+
+2. [`README.md`](https://github.com/alejoriosm04/F2F/blob/main/README.md) with
+   installation instructions.
+
 ## 4. Video
 
 [//]: # "Add the link to the video, ensuring access (YouTube, Vimeo).  All
