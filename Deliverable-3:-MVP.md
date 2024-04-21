@@ -199,6 +199,8 @@ addressed for this delivery [00:01:00 minute]. 3. Evidence of compliance with
 planned requirements for this iteration [00:02:00 minutes]. 1. Evidence of the
 Product Owner's and/or potential users' perceptions [00:01:00 minutes]."
 
+<http://www.youtube.com/watch?v=iu1o0oV7v0w>
+
 ## 5. Project management
 
 ### 5.1. Backlog
