@@ -16,6 +16,7 @@
     9. [[Weekly 9: 2024‐04‐04]]
     10. [[Weekly 10: 2024‐04‐11]]
     11. [[Weekly 11: 2024‐04‐16]]
+    12. [[Weekly 12: 2024‐04‐23]]
 2. Retrospective
     1. [[Retrospective 1|Retrospective 1: 2024‐02‐26]]
     2. [[Retrospective 2|Retrospective 2: 2024‐03‐23]]
