@@ -10,9 +10,9 @@
 - [6. Repository](#6-repository)
 - [7. Video](#7-video)
 - [8. Project management](#8-project-management)
-  - [8.1. Backlog](#51-backlog)
-  - [8.2. Weekly Meetings](#52-weekly-meetings)
-  - [8.3. Retrospective](#53-retrospective)
+  - [8.1. Backlog](#81-backlog)
+  - [8.2. Weekly Meetings](#82-weekly-meetings)
+  - [8.3. Retrospective](#83-retrospective)
 
 ---
 
