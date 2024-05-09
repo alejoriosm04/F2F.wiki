@@ -41,6 +41,8 @@ architecture. Include the technologies to be used, including names and, if
 applicable, versions of those technologies. This diagram must be made in a CASE
 tool and respect the rules of the graphical notation of UML."
 
+![Deployment diagram](images/deliverable-3/ftf-deployment-d3.png)
+
 ### 3.2. Implementation View
 
 [//]: # "Make a Component Diagram representing the software modules and their
@@ -55,6 +57,8 @@ structure of the data, including the relationships between them, how they are
 stored and how they are accessed. All this corresponds to the management of
 information in a permanent way (persistence). It is suggested to make a
 standardized relational model."
+
+![Data diagram](images/deliverable-3/ftf-data-d3.png)
 
 ## 4. Usability analysis
 
