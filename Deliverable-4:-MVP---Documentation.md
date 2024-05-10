@@ -84,6 +84,14 @@ before running the program. The commands (with their respective parameters, if
 required) to install the libraries. - The commands (with their respective
 parameters, if required) to run the program"
 
+1. [`requirements.txt`](https://github.com/alejoriosm04/F2F/blob/main/requirements.txt).
+
+   Generated with the [`pipreqs`](https://pypi.org/project/pipreqs/) package
+   (which only includes packages that have been imported in the project).
+
+2. [`README.md`](https://github.com/alejoriosm04/F2F/blob/main/README.md) with
+   installation instructions.
+
 ## 7. Video
 
 [//]: # "Add the link to the video, ensuring access (YouTube, Vimeo).  All
