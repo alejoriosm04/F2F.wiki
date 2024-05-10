@@ -65,6 +65,10 @@ standardized relational model."
 [//]: # "Perform a usability analysis of the solution. Capture information of
 users interacting with the solution and fill in the following table."
 
+| Comment/Observation                               | Possible improvement actions        | Improvement implementation (Yes/No) |
+| :------------------------------------------------ | :---------------------------------- | :---------------------------------- |
+| "I can't use the app since I don't speak English" | Add translation strings for Spanish | No                                  |
+
 ## 5. Future work
 
 [//]: # "Indicate what additional functionalities could be included in the
