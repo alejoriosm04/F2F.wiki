@@ -58,7 +58,7 @@ stored and how they are accessed. All this corresponds to the management of
 information in a permanent way (persistence). It is suggested to make a
 standardized relational model."
 
-![Data diagram](images/deliverable-3/ftf-data-d3.png)
+![Data diagram](images/deliverable-4/ftf-data-d4.png)
 
 ## 4. Usability analysis
 
