@@ -30,6 +30,8 @@ following parts: 1. Product Name. 2. Authors + University. 3. Problem it
 solves. 4. Product description. 5. Innovation, Differentiators, Product
 Benefits"
 
+![Infographic](./images/deliverable-4/ftf-infographic.png "Designed by Alejandro Ríos.")
+
 ## 3. System design
 
 ### 3.1. Deployment View
