@@ -20,6 +20,7 @@
     12. [[Weekly 12: 2024‐04‐23]]
     13. [[Weekly 13: 2024‐05‐02]]
     14. [[Weekly 14: 2024‐05‐07]]
+    15. [[Weekly 15: 2024‐05‐14]]
 2. Retrospective
     1. [[Retrospective 1|Retrospective 1: 2024‐02‐26]]
     2. [[Retrospective 2|Retrospective 2: 2024‐03‐23]]
