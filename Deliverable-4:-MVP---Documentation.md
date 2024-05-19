@@ -137,6 +137,8 @@ perceptions [00:01:00 minutes]."
 [//]: # "Requirements in the requested structure and with acceptance criteria,
 updated status, tasks and responsible individuals."
 
+Sprint backlog: <https://github.com/users/alejoriosm04/projects/1/views/3?filterQuery=iteration%3A%22Iteration+4%22>
+
 ### 8.2. Weekly Meetings
 
 [//]: # "Record weekly meetings (each student should answer: What did you do
