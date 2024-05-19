@@ -106,11 +106,22 @@ users interacting with the solution and fill in the following table."
 [//]: # "Indicate what additional functionalities could be included in the
 future in the proposed solution."
 
-- A more optimal pre-training model of recipe generation can be implemented within the application, through more accurate information and reference. **Allowing clearer results and avoiding errors in the generation of confusing results.**
-- Allow users to save recipes or ingredients as favorites. **Optimizing recipe history management and continuous updating of the kitchen.**
-- Greatly improve the user experience and user interface. **To provide a unique and branded experience.** Also, to offer more information before using the application, about its operation, scope, opinions, history, etc...
-- **Generation of more advanced and accurate analytics**, allowing to understand behaviors that offer future information about the user in a predictive way. Through the optimization of data structure and the design of advanced behavioral algorithms.
-- **Translation into different languages through Artificial Intelligence.** Allowing to make the product more scalable at a global level and expanding its image.
+- A more optimal pre-training model of recipe generation can be implemented
+  within the application, through more accurate information and reference.
+  **Allowing clearer results and avoiding errors in the generation of confusing
+  results.**
+- Allow users to save recipes or ingredients as favorites. **Optimizing recipe
+  history management and continuous updating of the kitchen.**
+- Greatly improve the user experience and user interface. **To provide a unique
+  and branded experience.** Also, to offer more information before using the
+  application, about its operation, scope, opinions, history, etc...
+- **Generation of more advanced and accurate analytics**, allowing to
+  understand behaviors that offer future information about the user in a
+  predictive way. Through the optimization of data structure and the design of
+  advanced behavioral algorithms.
+- **Translation into different languages through Artificial Intelligence.**
+  Allowing to make the product more scalable at a global level and expanding
+  its image.
 
 ## 6. Repository
 
