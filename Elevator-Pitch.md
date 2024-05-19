@@ -19,3 +19,24 @@
 > Imagina una aplicación web que no solo te ayuda a utilizar al máximo los ingredientes que ya tienes en tu nevera, sino que también te sorprende con sugerencias de recetas personalizadas, todo gracias a nuestro potente motor de inteligencia artificial. Desde un desayuno energético para comenzar el día con el pie derecho hasta un almuerzo que te mantenga en marcha durante tus actividades, FridgeToFeast está aquí para hacerte la vida más fácil y deliciosa.
 >
 > ¿Qué te parece convertir cada comida en una experiencia memorable? Únete a la comunidad de FridgeToFeast y descubre el placer de cocinar con lo que ya tienes a mano. ¡Di adiós al estrés de planificar y preparar tus comidas y dale la bienvenida a una nueva era de sabor y bienestar! ¡Descarga nuestra aplicación web hoy mismo y comienza tu viaje hacia una alimentación más saludable y sostenible!
+
+## Demo 4 (Luis)
+
+¿Sabías que, en 2022, el 20% de la comida producida en el mundo se desperdició?
+
+Mi nombre es Luis Torres, y junto con Alejandro Ríos, Danniela Zárate, y Sara
+Cortés, hemos desarrollado el proyecto FridgeToFeast.
+
+Hoy día es fácil caer en decisiones poco saludables a la hora de comer, o dejar
+que la comida que compraste se dañe.
+
+Con FridgeToFeast, una aplicación web fácil de usar, analizamos los ingredientes
+que ya tienes en tu casa para ofrecerte recetas personalizadas. Así que no solo
+aprovechas los alimentos que tienes, sino que también disfrutas de comidas
+deliciosas y saludables adaptadas a tus necesidades.
+
+Desde un desayuno rápido hasta una cena familiar, FridgeToFeast te ayuda a hacer
+de la comida un momento destacado de tu día. Sin estrés ni desperdicios.
+
+Prueba nuestra aplicación web y descubre las posibilidades de recetas saludables
+y sostenibles que tienes a tu alcance hoy.
