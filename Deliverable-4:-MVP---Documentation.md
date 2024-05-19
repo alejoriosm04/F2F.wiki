@@ -152,6 +152,8 @@ application's operation, highlighting the most important functionalities
 [00:03:00 minute]. 4.Evidence of the Product Owner's and/or potential users'
 perceptions [00:01:00 minutes]."
 
+<https://www.youtube.com/watch?v=tCy5E_lSM6E>
+
 ## 8. Project management
 
 ### 8.1. Backlog
