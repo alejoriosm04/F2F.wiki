@@ -35,7 +35,7 @@ written in the correct format"
 | FR08                   | Upon entering, the authentication system should allow login associated with their email.                                                                | Yes       |
 | FR09                   | If the user wants to see statistics, the web app shall provide custom reports if there is data in the statistics section.                               | Yes       |
 | FR10                   | If the user wants to connect on different devices, the web app could be accessed on any modern cell phone or computer.                                  | Yes       |
-| FR11                   | When entering on a Monday, the web app should remind the user to update their Kitchen information.                                                      | Yes       |
+| FR11                   | When a user enters the web application, the web app should remind the user to update their Kitchen information.                                                      | Yes       |
 | FR13                   | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                    | Yes       |
 | FR14                   | When a recipe is generated the web app shall be able to display from the LLM API answer the recipe image                                                | Yes       |
 | FR15                   | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                  | Yes       |
