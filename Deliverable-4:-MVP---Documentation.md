@@ -97,7 +97,7 @@ users interacting with the solution and fill in the following table."
 | "I can't add exact quantities of what I have" | Add the possibility to easily manage the quantities of the ingredients | Yes                                  |
 | "If I add things that are not food to the kitchen, the system uses them in the recipe, without having any control over whether it is possible to use them as food." | Configure the model to be more accurate with the ingredients and verify that it is food or not. To avoid errors when generating recipes | No                                  |
 | "In some cases, it may not be obvious that you need to click on the logo on the page to return to the home page and generate recipes" | Add a "Generate Recipe" section to the main menu for similar redirection, in addition to the option of clicking the logo to be redirected to the home page. | Yes 
-| "I can't add exact quantities of what I have" | Add the possibility to easily manage the quantities of the ingredients | Yes
+| "If the ingredient list is already too long, I can't easily see the ingredient I just added to my kitchen because it's at the end" | Sort the ingredients in descending order by time. | Yes
 
 ## 5. Future work
 
