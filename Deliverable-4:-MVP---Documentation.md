@@ -27,7 +27,7 @@ written in the correct format"
 | FR01                   | If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty. | Yes       |
 | FR02                   | After adding all ingredients, the web app should allow the user to write the request in a text box element.                                             | Yes       |
 | FR03                   | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.                                                 | Yes       |
-| FR04                   | When the Kitchen is updated, the system should save the timestamp in the database.                                                                      | No        |
+| FR04                   | When the Kitchen is updated, the system should save the timestamp in the database.                                                                      | Yes        |
 | FR05                   | As soon as the request is sent the web app shall be able to display from the LLM API answer the recipe if the ingredients were actually edible          | Yes       |
 | FR06                   | When the user wants a new recipe, the web app could allow choosing the kind of food to eat or cook.                                                     | Yes       |
 | FR07                   | If a new user wants to use the platform, the web app shall require signing up with email and password.                                                  | Yes       |
