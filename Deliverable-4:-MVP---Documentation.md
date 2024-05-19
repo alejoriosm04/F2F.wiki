@@ -144,3 +144,8 @@ Sprint backlog: <https://github.com/users/alejoriosm04/projects/1/views/3?filter
 last week? What are you going to do this week? Are there any obstacles in the
 way?). Meetings with the Product Owner must be recorded. Follow-up activities
 with project managers should be participated in and recorded"
+
+1. [[Weekly 12: 2024‐04‐23]]
+2. [[Weekly 13: 2024‐05‐02]]
+3. [[Weekly 14: 2024‐05‐07]]
+4. [[Weekly 15: 2024‐05‐14]]
