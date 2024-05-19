@@ -23,6 +23,30 @@ were developed and which were not. If new requirements were defined in the
 project's development, add them to this table as well. The requirements must be
 written in the correct format"
 
+| Requirement identifier | Requirement                                                                                                                                             | Developed |
+| :--------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------ | :-------- |
+| FR01                   | If the user wants to add ingredients to the request, the web app shall allow writing the ingredients if the list of items in their Kitchen is nonempty. | Yes       |
+| FR02                   | After adding all ingredients, the web app should allow the user to write the request in a text box element.                                             | Yes       |
+| FR03                   | If the user wants to manage an ingredient, the web app shall provide the ability to edit their Kitchen.                                                 | Yes       |
+| FR04                   | When the Kitchen is updated, the system should save the timestamp in the database.                                                                      | No        |
+| FR05                   | As soon as the request is sent the web app shall be able to display from the LLM API answer the recipe if the ingredients were actually edible          | Yes       |
+| FR06                   | When the user wants a new recipe, the web app could allow choosing the kind of food to eat or cook.                                                     | Yes       |
+| FR07                   | If a new user wants to use the platform, the web app shall require signing up with email and password.                                                  | Yes       |
+| FR08                   | Upon entering, the authentication system should allow login associated with their email.                                                                | Yes       |
+| FR09                   | If the user wants to see statistics, the web app shall provide custom reports if there is data in the statistics section.                               | Yes       |
+| FR10                   | If the user wants to connect on different devices, the web app could be accessed on any modern cell phone or computer.                                  | Yes       |
+| FR11                   | When entering on a Monday, the web app should remind the user to update their Kitchen information.                                                      | Yes       |
+| FR13                   | If the user wants to see their recipes history, the web app should provide access if there is data in their profile.                                    | Yes       |
+| FR14                   | When a recipe is generated the web app shall be able to display from the LLM API answer the recipe image                                                | Yes       |
+| FR15                   | When the user wants a new recipe, the web app could allow indicating the number of people to cook for.                                                  | Yes       |
+| FR16                   | When the user wants to generate a new report, the web app should provide custom reports if the last report was generated at least 15 days before.       | Yes       |
+| FR17                   | Upon entering, the authentication system should authorize access for allowed users only.                                                                | Yes       |
+| FR18                   | Before sending the request to an LLM API the system shall count all daily requests sent by the user                                                     | No        |
+| FR19                   | When a recipe is generated, the web app shall allow the user to mark the recipe as favourite.                                                           | No        |
+| FR20                   | If the user wants to unmark a favourite recipe, the web app shall allow this if the favourites list is not empty.                                       | No        |
+| FR21                   | Upon entering, the web app shall allow the user to see the favourites list in the favourites section.                                                   | No        |
+| FR22                   | While the application is loading, the web app should display an animation of a food item.                                                               | No        |
+
 ## 2. Infographic
 
 [//]: # "Make an Infographic of the Product/Service, which should contain the
