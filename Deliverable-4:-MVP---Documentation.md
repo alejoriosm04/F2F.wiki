@@ -96,7 +96,7 @@ users interacting with the solution and fill in the following table."
 | "I don't understand what to do when I register. There are no clear instructions on where I am and what is the main thing in the application." | Add clearer instructions at the prompt, add a call to action that invites the user to enter something and add the home page to the top navigation bar. | Yes                                 |
 | "I can't add exact quantities of what I have" | Add the possibility to easily manage the quantities of the ingredients | Yes                                  |
 | "If I add things that are not food to the kitchen, the system uses them in the recipe, without having any control over whether it is possible to use them as food." | Configure the model to be more accurate with the ingredients and verify that it is food or not. To avoid errors when generating recipes | No                                  |
-| "I can't add exact quantities of what I have" | Add the possibility to easily manage the quantities of the ingredients | Yes  
+| "In some cases, it may not be obvious that you need to click on the logo on the page to return to the home page and generate recipes" | In addition to the option of clicking the logo to be redirected to the home page, a "Generate Recipe" section could also be added to the main menu for similar redirection. | Yes  
 
 ## 5. Future work
 
