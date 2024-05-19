@@ -75,6 +75,8 @@ dependency relationships. The diagram must represent all functional
 requirements. This diagram must be made in a CASE tool and respect the rules of
 the graphical notation of UML."
 
+![Component diagram](images/deliverable-3/ftf-component-d3.jpg)
+
 ### 3.3. Data Model
 
 [//]: # "Present the Data Model of your product. A data model shows the logical
