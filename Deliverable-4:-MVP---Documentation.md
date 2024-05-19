@@ -12,7 +12,6 @@
 - [8. Project management](#8-project-management)
   - [8.1. Backlog](#81-backlog)
   - [8.2. Weekly Meetings](#82-weekly-meetings)
-  - [8.3. Retrospective](#83-retrospective)
 
 ---
 
@@ -145,10 +144,3 @@ Sprint backlog: <https://github.com/users/alejoriosm04/projects/1/views/3?filter
 last week? What are you going to do this week? Are there any obstacles in the
 way?). Meetings with the Product Owner must be recorded. Follow-up activities
 with project managers should be participated in and recorded"
-
-### 8.3. Retrospective
-
-[//]: # "Record Sprint Retrospective after the Sprint Review. Answer the
-questions: What should we continue to do (best practices)? What should we start
-doing (process improvements)? What should we stop doing (process problems and
-bottlenecks)?"
