@@ -93,6 +93,7 @@ users interacting with the solution and fill in the following table."
 | Comment/Observation                               | Possible improvement actions        | Improvement implementation (Yes/No) |
 | :------------------------------------------------ | :---------------------------------- | :---------------------------------- |
 | "I can't use the app since I don't speak English" | Add translation strings for Spanish | No                                  |
+| "I don't understand what to do when I register. There are no clear instructions on where I am and what is the main thing in the application." | Add clearer instructions at the prompt, add a call to action that invites the user to enter something and add the home page to the top navigation bar. | Yes                                 |
 
 ## 5. Future work
 
