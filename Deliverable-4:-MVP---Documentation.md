@@ -120,6 +120,8 @@ future in the proposed solution."
   design of advanced behavioral algorithms.
 - **Translation into different languages.** Allowing to make the product more
   scalable at a global level and expanding its image.
+- **Using the last activity as a reference to schedule kitchen updates** enhances system efficiency and scalability by setting a fixed interval between 
+  updates.
 
 ## 6. Repository
 
