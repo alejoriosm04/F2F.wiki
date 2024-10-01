@@ -340,7 +340,8 @@ Content of the video:
     • Team members.
     • Top 12 functional requirements (prioritization activity must be done first)."
 
-<https://www.youtube.com/watch?v=lxi5NILhVKY>
+<https://www.youtube.com/watch?v=dQw4w9WgXcQ>
+<!-- <https://www.youtube.com/watch?v=lxi5NILhVKY> -->
 
 ## 5. Project management
 

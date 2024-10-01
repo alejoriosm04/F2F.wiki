@@ -45,7 +45,8 @@ https://dbdiagram.io/d/FridgeToFeast-F2F-Data-Model-65ecb480b1f3d4062c8624e5")
 
 ## 4. Video
 
-<https://www.youtube.com/watch?v=3f4RYj5Hgo0>
+<https://www.youtube.com/watch?v=dQw4w9WgXcQ>
+<!-- <https://www.youtube.com/watch?v=3f4RYj5Hgo0> -->
 
 ## 5. Project management
 

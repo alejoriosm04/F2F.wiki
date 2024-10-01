@@ -98,7 +98,7 @@ users interacting with the solution and fill in the following table."
 | "I don't understand what to do when I register. There are no clear instructions on where I am and what is the main thing in the application." | Add clearer instructions at the prompt, add a call to action that invites the user to enter something and add the home page to the top navigation bar. | Yes                                 |
 | "I can't add exact quantities of what I have" | Add the possibility to easily manage the quantities of the ingredients | Yes                                  |
 | "If I add things that are not food to the kitchen, the system uses them in the recipe, without having any control over whether it is possible to use them as food." | Configure the model to be more accurate with the ingredients and verify that it is food or not. To avoid errors when generating recipes | No                                  |
-| "In some cases, it may not be obvious that you need to click on the logo on the page to return to the home page and generate recipes" | Add a "Generate Recipe" section to the main menu for similar redirection, in addition to the option of clicking the logo to be redirected to the home page. | Yes 
+| "In some cases, it may not be obvious that you need to click on the logo on the page to return to the home page and generate recipes" | Add a "Generate Recipe" section to the main menu for similar redirection, in addition to the option of clicking the logo to be redirected to the home page. | Yes
 | "If the ingredient list is already too long, I can't easily see the ingredient I just added to my kitchen because it's at the end" | Sort the ingredients in descending order by time. | Yes
 
 ## 5. Future work
@@ -153,7 +153,8 @@ application's operation, highlighting the most important functionalities
 [00:03:00 minute]. 4.Evidence of the Product Owner's and/or potential users'
 perceptions [00:01:00 minutes]."
 
-<https://www.youtube.com/watch?v=tCy5E_lSM6E>
+<https://www.youtube.com/watch?v=dQw4w9WgXcQ>
+<!-- <https://www.youtube.com/watch?v=tCy5E_lSM6E> -->
 
 ## 8. Project management
 
